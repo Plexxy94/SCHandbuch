@@ -71,8 +71,8 @@
     },
     "heimat": {
       "patch": "4.10.3",
-      "date": "2026-11-12",
-      "basis": "Seitentext: Stand 12. Nov. 2026, Patch 4.10.3"
+      "date": "2026-12-01",
+      "basis": "Seitentext: Bug-Meldungen je Ort bis 1. Dez. 2026 (RSI Known Issues 4.10.3, sc-advisory), Patch 4.10.3"
     },
     "bugs": {
       "patch": "4.10.2",
@@ -83,8 +83,8 @@
     },
     "vanduul": {
       "patch": "4.10.3",
-      "date": null,
-      "basis": "Kopfzeile: neu in 4.10.3"
+      "date": "2026-11-12",
+      "basis": "Offizielle Patch Notes 4.10.3 LIVE vom 12. Nov. 2026; Belohnungsbeträge nennt CIG nicht"
     },
     "recco": {
       "patch": "4.10",
