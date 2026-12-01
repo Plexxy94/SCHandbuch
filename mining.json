@@ -1114,10 +1114,6 @@
   "agricium": {
    "ref": [
     [
-     11000,
-     "ARC-L4"
-    ],
-    [
      10000,
      "TDD Area 18"
     ],
@@ -1131,7 +1127,11 @@
     ],
     [
      10000,
-     "HUR-L3"
+     "HUR-L4"
+    ],
+    [
+     10000,
+     "TDD Orison"
     ]
    ]
   },
@@ -1187,10 +1187,6 @@
    "ref": [
     [
      22000,
-     "HUR-L1"
-    ],
-    [
-     22000,
      "HUR-L5"
     ],
     [
@@ -1204,6 +1200,10 @@
     [
      20000,
      "TDD New Babbage"
+    ],
+    [
+     20000,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1276,12 +1276,12 @@
      "Rat's Nest"
     ],
     [
-     3900,
-     "Baijini Point"
+     3700,
+     "TDD Area 18"
     ],
     [
      3700,
-     "TDD Area 18"
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1326,6 +1326,10 @@
   "diamond": {
    "ref": [
     [
+     9400,
+     "HUR-L1"
+    ],
+    [
      8200,
      "Rod's Fuel"
     ],
@@ -1340,10 +1344,6 @@
     [
      7700,
      "Rappel"
-    ],
-    [
-     7700,
-     "Dunboro"
     ]
    ]
   },
@@ -1532,16 +1532,16 @@
      "Stanton Gateway (Nyx)"
     ],
     [
-     5400,
-     "Nyx Gateway (Stanton)"
-    ],
-    [
      4700,
      "Seraphim"
     ],
     [
      4600,
      "Patch City"
+    ],
+    [
+     4500,
+     "Nyx Gateway (Stanton)"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-01T18:34:02+00:00"
+ "updated": "2026-12-01T19:34:04+00:00"
 }
