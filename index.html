@@ -19,7 +19,7 @@
 <link rel="preload" href="fonts/chakra-petch-700-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/chakra-petch-600-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="ships.js?v=20261120" as="script">
+<link rel="preload" href="ships.js?v=20261201" as="script">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="style.css?v=20261153">
 </head>
@@ -4937,7 +4937,7 @@ window.SC_MINE = (function () {
 })();
 </script>
 
-<script src="ships.js?v=20261120"></script>
+<script src="ships.js?v=20261201"></script>
 <script>
 /* ---------- Schiffe ---------- */
 (function () {
@@ -5218,7 +5218,7 @@ window.SC_MINE = (function () {
     if (detailReady) return detailReady;
     detailReady = new Promise(function (ok) {
       var sc = document.createElement('script');
-      sc.src = 'ships-detail.js?v=20261119'; sc.onload = ok; sc.onerror = ok;
+      sc.src = 'ships-detail.js?v=20261201'; sc.onload = ok; sc.onerror = ok;
       document.head.appendChild(sc);
     });
     return detailReady;

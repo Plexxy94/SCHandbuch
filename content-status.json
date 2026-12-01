@@ -134,8 +134,8 @@
     },
     "schiffe": {
       "patch": "4.10.3",
-      "date": "2026-11-17",
-      "basis": "Datenstand: Preise, Händler und Fracht am 17.11.2026 gegen die Wiki-API (Spielversion 4.10.3-LIVE.13165946) abgeglichen",
+      "date": "2026-12-01",
+      "basis": "Datenstand: Kauf- und Mietpreise am 1.12.2026 bei 220 von 227 Schiffen gegen UEX abgeglichen (Spielversion 4.10.3-LIVE.13165946, Wiki-API). Sieben Sondereditionen haben dort keinen Preis.",
       "kind": "Datenstand",
       "state": "teilweise",
       "reason": "Preise, Händler und Fracht entsprechen 4.10.3. Die Besatzungsangaben und Gewichte einzelner Schiffe sind noch nicht abgeglichen, weil das Wiki dort teils widersprüchliche Werte liefert. Galaxy und Liberator sind im Spiel noch bei keinem Händler gelistet."
