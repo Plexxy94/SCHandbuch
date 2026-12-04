@@ -16,6 +16,7 @@ import json, os
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -37,8 +38,18 @@ def get(url, data=None):
         h["Content-Type"] = "application/json"
         data = json.dumps(data).encode()
     req = urllib.request.Request(url, data=data, headers=h, method="POST" if data is not None else "GET")
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+    # RSI antwortet gelegentlich kurz mit 403/429/5xx (Schutz vor Lastspitzen): mehrmals mit Wartezeit versuchen
+    for versuch in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (403, 408, 429, 500, 502, 503, 504) or versuch == 4:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if versuch == 4:
+                raise
+        time.sleep(5 * (versuch + 1) ** 2)
 
 
 def api(path, body):
