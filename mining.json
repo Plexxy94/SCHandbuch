@@ -1155,7 +1155,7 @@
     ],
     [
      3800,
-     "TDD Orison"
+     "Port Tressler"
     ]
    ]
   },
@@ -1227,7 +1227,7 @@
     ],
     [
      30000,
-     "Jackson's Swap"
+     "Endgame"
     ]
    ]
   },
@@ -1265,7 +1265,15 @@
    "ref": [
     [
      4400,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     4400,
      "Stanton Gateway (Pyro)"
+    ],
+    [
+     4300,
+     "Pyro Gateway (Stanton)"
     ],
     [
      4200,
@@ -1274,14 +1282,6 @@
     [
      4000,
      "Rod's Fuel"
-    ],
-    [
-     3900,
-     "Baijini Point"
-    ],
-    [
-     3700,
-     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1310,16 +1310,16 @@
      "Orbituary"
     ],
     [
-     4100,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1398,16 +1398,16 @@
   "iron": {
    "ref": [
     [
+     3900,
+     "Endgame"
+    ],
+    [
      3600,
      "Megumi"
     ],
     [
      3600,
      "Dudley & Daughters"
-    ],
-    [
-     3500,
-     "Nyx Gateway (Stanton)"
     ],
     [
      3500,
@@ -1465,11 +1465,11 @@
     ],
     [
      8700,
-     "Patch City"
+     "Ruin Station"
     ],
     [
      8700,
-     "Endgame"
+     "Patch City"
     ]
    ]
   },
@@ -1528,11 +1528,7 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     5200,
-     "Nyx Gateway (Stanton)"
-    ],
-    [
-     5000,
+     4700,
      "Pyro Gateway (Stanton)"
     ],
     [
@@ -1542,6 +1538,10 @@
     [
      4400,
      "TDD Area 18"
+    ],
+    [
+     4400,
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-06T19:18:49+00:00"
+ "updated": "2026-12-07T01:53:29+00:00"
 }
