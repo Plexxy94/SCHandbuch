@@ -1306,12 +1306,12 @@
      "Rod's Fuel"
     ],
     [
-     4100,
-     "Terra Gateway (Stanton)"
+     4400,
+     "Orbituary"
     ],
     [
-     3900,
-     "Orbituary"
+     4100,
+     "Terra Gateway (Stanton)"
     ],
     [
      3700,
@@ -1693,11 +1693,11 @@
     ],
     [
      4500,
-     "Baijini Point"
+     "Port Tressler"
     ],
     [
-     4500,
-     "Port Tressler"
+     4400,
+     "Baijini Point"
     ],
     [
      4300,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-08T02:06:10+00:00"
+ "updated": "2026-12-08T13:18:18+00:00"
 }
