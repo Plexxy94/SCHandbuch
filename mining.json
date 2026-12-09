@@ -1218,16 +1218,16 @@
      "The Golden Riviera"
     ],
     [
+     31000,
+     "Rat's Nest"
+    ],
+    [
      30000,
      "Rod's Fuel"
     ],
     [
      30000,
      "Patch City"
-    ],
-    [
-     30000,
-     "Endgame"
     ]
    ]
   },
@@ -1272,7 +1272,7 @@
      "Rat's Nest"
     ],
     [
-     3800,
+     3900,
      "Baijini Point"
     ],
     [
@@ -1374,6 +1374,10 @@
   "hephaestanite": {
    "ref": [
     [
+     4867,
+     "ARC-L4"
+    ],
+    [
      4800,
      "TDD Area 18"
     ],
@@ -1388,10 +1392,6 @@
     [
      4800,
      "CRU-L1"
-    ],
-    [
-     4800,
-     "ARC-L4"
     ]
    ]
   },
@@ -1460,16 +1460,16 @@
      "Dudley & Daughters"
     ],
     [
+     9100,
+     "TDD New Babbage"
+    ],
+    [
      8900,
      "CBD Lorville"
     ],
     [
      8700,
      "Ruin Station"
-    ],
-    [
-     8700,
-     "Patch City"
     ]
    ]
   },
@@ -1693,11 +1693,11 @@
     ],
     [
      4500,
-     "Baijini Point"
+     "Port Tressler"
     ],
     [
-     4500,
-     "Port Tressler"
+     4400,
+     "Baijini Point"
     ],
     [
      4300,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-09T00:45:55+00:00"
+ "updated": "2026-12-09T12:50:11+00:00"
 }
