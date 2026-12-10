@@ -1138,10 +1138,6 @@
   "aluminum": {
    "ref": [
     [
-     4300,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      4000,
      "Everus Harbor"
     ],
@@ -1156,6 +1152,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "Terra Gateway (Stanton)"
     ]
    ]
   },
@@ -1203,7 +1203,7 @@
     ],
     [
      20000,
-     "TDD Area 18"
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1276,7 +1276,7 @@
      "Baijini Point"
     ],
     [
-     3700,
+     3780,
      "TDD Area 18"
     ],
     [
@@ -1406,16 +1406,16 @@
      "Gaslight"
     ],
     [
+     3700,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3600,
      "Rod's Fuel"
     ],
     [
      3600,
      "Megumi"
-    ],
-    [
-     3600,
-     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1629,11 +1629,11 @@
     ],
     [
      2400,
-     "Seraphim"
+     "Terra Gateway (Stanton)"
     ],
     [
      2400,
-     "CBD Lorville"
+     "Seraphim"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-10T04:12:15+00:00"
+ "updated": "2026-12-10T19:45:37+00:00"
 }
