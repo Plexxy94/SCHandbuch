@@ -323,33 +323,6 @@
    "channel": "Transmission",
    "category": "Undefined",
    "series": "None"
-  },
-  {
-   "id": 21427,
-   "title": "Jump Point Now Available!",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21427-Jump-Point-Now-Available",
-   "date": "2026-10-30T19:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
-  },
-  {
-   "id": 21423,
-   "title": "10 From the Community",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21423-10-From-The-Community",
-   "date": "2026-10-30T19:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
-  },
-  {
-   "id": 21421,
-   "title": "This Week in Star Citizen",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21421-This-Week-In-Star-Citizen",
-   "date": "2026-10-30T19:00:00+00:00",
-   "channel": "Transmission",
-   "category": "Undefined",
-   "series": "None"
   }
  ],
  "exec": {
@@ -639,6 +612,6 @@
    }
   ]
  },
- "updated": "2026-12-09T00:45:53+00:00",
- "checked": "2026-12-09T12:50:11+00:00"
+ "updated": "2026-12-10T04:12:12+00:00",
+ "checked": "2026-12-10T04:12:12+00:00"
 }
