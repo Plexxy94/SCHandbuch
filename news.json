@@ -71,6 +71,15 @@
  ],
  "commlinks": [
   {
+   "id": 21463,
+   "title": "Luminalia 2956 Spirit of Tsikti Efanga Contest",
+   "url": "https://robertsspaceindustries.com/en/Luminalia-2956-Spirit-of-Tsikti-Efanga-Contest",
+   "date": "2026-12-10T16:00:00+00:00",
+   "channel": "Undefined",
+   "category": "Undefined",
+   "series": "None"
+  },
+  {
    "id": 9580976,
    "title": "Luminalia 2956: Celebrate the Glow Festival With Us!",
    "src": "Spectrum",
@@ -626,6 +635,6 @@
    }
   ]
  },
- "updated": "2026-12-10T19:45:35+00:00",
- "checked": "2026-12-10T19:45:35+00:00"
+ "updated": "2026-12-11T10:18:08+00:00",
+ "checked": "2026-12-11T10:18:08+00:00"
 }
