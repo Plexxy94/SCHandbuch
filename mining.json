@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4000,
+     "Everus Harbor"
+    ],
+    [
      3800,
      "TDD Area 18"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "Terra Gateway (Stanton)"
-    ],
-    [
-     3800,
-     "TDD Orison"
     ]
    ]
   },
@@ -1310,12 +1310,12 @@
      "Terra Gateway (Stanton)"
     ],
     [
-     4000,
-     "Rod's Fuel"
+     4100,
+     "Everus Harbor"
     ],
     [
      4000,
-     "Everus Harbor"
+     "Rod's Fuel"
     ],
     [
      3700,
@@ -1415,7 +1415,7 @@
     ],
     [
      3500,
-     "PSS Theta"
+     "PSS Delta"
     ]
    ],
    "raw": [
@@ -1556,16 +1556,16 @@
      "Ashland"
     ],
     [
+     76000,
+     "Levski"
+    ],
+    [
      74000,
      "The Golden Riviera"
     ],
     [
      74000,
      "Sacren's Plot"
-    ],
-    [
-     71000,
-     "Levski"
     ]
    ]
   },
@@ -1640,6 +1640,10 @@
   "stileron": {
    "ref": [
     [
+     160000,
+     "Levski"
+    ],
+    [
      150000,
      "Deakins Research"
     ],
@@ -1654,10 +1658,6 @@
     [
      140000,
      "Rayari Kaltag"
-    ],
-    [
-     140000,
-     "Terra Mills"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-12T04:15:23+00:00"
+ "updated": "2026-12-12T19:48:36+00:00"
 }
