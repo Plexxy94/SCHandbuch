@@ -1131,16 +1131,12 @@
     ],
     [
      10000,
-     "HUR-L3"
+     "ARC-L3"
     ]
    ]
   },
   "aluminum": {
    "ref": [
-    [
-     4000,
-     "Everus Harbor"
-    ],
     [
      3800,
      "TDD Area 18"
@@ -1156,6 +1152,10 @@
     [
      3800,
      "Terra Gateway (Stanton)"
+    ],
+    [
+     3800,
+     "TDD Orison"
     ]
    ]
   },
@@ -1264,15 +1264,15 @@
   "copper": {
    "ref": [
     [
-     4700,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      4200,
      "Rat's Nest"
     ],
     [
-     3800,
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3900,
      "Baijini Point"
     ],
     [
@@ -1310,12 +1310,12 @@
      "Terra Gateway (Stanton)"
     ],
     [
-     4100,
-     "Everus Harbor"
+     4000,
+     "Rod's Fuel"
     ],
     [
      4000,
-     "Rod's Fuel"
+     "Everus Harbor"
     ],
     [
      3700,
@@ -1398,16 +1398,8 @@
   "iron": {
    "ref": [
     [
-     3900,
-     "Endgame"
-    ],
-    [
      3800,
      "Gaslight"
-    ],
-    [
-     3700,
-     "Terra Gateway (Stanton)"
     ],
     [
      3600,
@@ -1416,6 +1408,14 @@
     [
      3600,
      "Megumi"
+    ],
+    [
+     3600,
+     "Dudley & Daughters"
+    ],
+    [
+     3500,
+     "PSS Theta"
     ]
    ],
    "raw": [
@@ -1460,16 +1460,16 @@
      "Dudley & Daughters"
     ],
     [
+     9000,
+     "TDD Orison"
+    ],
+    [
      8900,
      "CBD Lorville"
     ],
     [
      8700,
      "Ruin Station"
-    ],
-    [
-     8700,
-     "Patch City"
     ]
    ]
   },
@@ -1477,15 +1477,15 @@
    "ref": [
     [
      51000,
-     "TDD Orison"
-    ],
-    [
-     51000,
      "TDD New Babbage"
     ],
     [
      51000,
      "TDD Area 18"
+    ],
+    [
+     50000,
+     "TDD Orison"
     ],
     [
      46000,
@@ -1528,12 +1528,12 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     4600,
-     "Patch City"
+     4700,
+     "Seraphim"
     ],
     [
      4600,
-     "Seraphim"
+     "Patch City"
     ],
     [
      4400,
@@ -1629,11 +1629,11 @@
     ],
     [
      2400,
-     "Terra Gateway (Stanton)"
+     "Seraphim"
     ],
     [
      2400,
-     "Seraphim"
+     "CBD Lorville"
     ]
    ]
   },
@@ -1664,6 +1664,10 @@
   "taranite": {
    "ref": [
     [
+     29000,
+     "TDD Orison"
+    ],
+    [
      28000,
      "TDD New Babbage"
     ],
@@ -1678,10 +1682,6 @@
     [
      27000,
      "CBD Lorville"
-    ],
-    [
-     27000,
-     "TDD Orison"
     ]
    ]
   },
@@ -1716,10 +1716,6 @@
      "Starlight Service"
     ],
     [
-     8400,
-     "ARC-L3"
-    ],
-    [
      8300,
      "TDD Area 18"
     ],
@@ -1730,6 +1726,10 @@
     [
      8300,
      "CBD Lorville"
+    ],
+    [
+     8300,
+     "Ruin Station"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-11T10:18:08+00:00"
+ "updated": "2026-12-12T04:15:23+00:00"
 }
