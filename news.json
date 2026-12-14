@@ -108,6 +108,13 @@
    "approx": true
   },
   {
+   "id": 21470,
+   "title": "Twitch Drops: Luminalia 2956",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956",
+   "date": "2026-12-07T00:59:45+00:00",
+   "approx": true
+  },
+  {
    "id": 21312,
    "title": "December 2026 Subscriber Promotions",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
@@ -119,13 +126,6 @@
    "title": "Behind the Ships - Ground Vehicles in Alpha 5.0",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21478-Behind-The-Ships",
    "date": "2026-12-04T16:09:11+00:00",
-   "approx": true
-  },
-  {
-   "id": 21470,
-   "title": "Twitch Drops: Luminalia 2956",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956",
-   "date": "2026-12-03T18:44:36+00:00",
    "approx": true
   },
   {
@@ -330,13 +330,6 @@
    "src": "Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/intergalactic-aerospace-expo-2956-save-the-date",
    "date": "2026-11-06T15:40:00+00:00"
-  },
-  {
-   "id": 9575799,
-   "title": "RSI Launcher 2.19.2 Release Notes",
-   "src": "Spectrum",
-   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/rsi-launcher-2-19-1-release-notes",
-   "date": "2026-11-03T15:00:00+00:00"
   }
  ],
  "exec": {
@@ -626,6 +619,6 @@
    }
   ]
  },
- "updated": "2026-12-13T08:38:19+00:00",
- "checked": "2026-12-13T08:38:19+00:00"
+ "updated": "2026-12-14T00:59:47+00:00",
+ "checked": "2026-12-14T00:59:47+00:00"
 }
