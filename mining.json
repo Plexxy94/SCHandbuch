@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4300,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      4000,
      "Port Tressler"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "TDD New Babbage"
-    ],
-    [
-     3800,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1264,6 +1264,10 @@
   "copper": {
    "ref": [
     [
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3900,
      "Pyro Gateway (Stanton)"
     ],
@@ -1278,10 +1282,6 @@
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "Terra Gateway (Stanton)"
     ]
    ],
    "raw": [
@@ -1310,16 +1310,16 @@
      "Rod's Fuel"
     ],
     [
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1374,6 +1374,10 @@
   "hephaestanite": {
    "ref": [
     [
+     6000,
+     "MIC-L5"
+    ],
+    [
      5500,
      "MIC-L4"
     ],
@@ -1388,17 +1392,17 @@
     [
      4800,
      "TDD Orison"
-    ],
-    [
-     4800,
-     "CRU-L1"
     ]
    ]
   },
   "iron": {
    "ref": [
     [
-     3800,
+     3900,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3700,
      "Gaslight"
     ],
     [
@@ -1412,10 +1416,6 @@
     [
      3600,
      "Endgame"
-    ],
-    [
-     3600,
-     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-14T00:59:48+00:00"
+ "updated": "2026-12-14T15:43:02+00:00"
 }
