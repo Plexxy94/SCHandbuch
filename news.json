@@ -71,6 +71,13 @@
  ],
  "commlinks": [
   {
+   "id": 21488,
+   "title": "This Week in Star Citizen - December 14, 2026",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21488-This-Week-In-Star-Citizen",
+   "date": "2026-12-14T12:00:00+00:00",
+   "approx": true
+  },
+  {
    "id": 21463,
    "title": "Luminalia 2956 Spirit of Tsikti Efanga Contest",
    "url": "https://robertsspaceindustries.com/en/Luminalia-2956-Spirit-of-Tsikti-Efanga-Contest",
@@ -294,13 +301,6 @@
    "title": "IAE 2956 Grey's Market",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21403-IAE-2956-Greys-Market",
    "date": "2026-11-21T20:57:31+00:00",
-   "approx": true
-  },
-  {
-   "id": 21407,
-   "title": "IAE 2956 Drake Interplanetary",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21407-IAE-2956-Drake-Interplanetary",
-   "date": "2026-11-20T21:59:35+00:00",
    "approx": true
   },
   {
@@ -619,6 +619,6 @@
    }
   ]
  },
- "updated": "2026-12-14T00:59:47+00:00",
- "checked": "2026-12-14T15:43:00+00:00"
+ "updated": "2026-12-15T12:42:55+00:00",
+ "checked": "2026-12-15T12:42:55+00:00"
 }

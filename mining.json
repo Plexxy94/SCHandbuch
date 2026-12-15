@@ -1138,14 +1138,6 @@
   "aluminum": {
    "ref": [
     [
-     4300,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     4000,
-     "Port Tressler"
-    ],
-    [
      3900,
      "Everus Harbor"
     ],
@@ -1156,6 +1148,14 @@
     [
      3800,
      "TDD New Babbage"
+    ],
+    [
+     3800,
+     "CBD Lorville"
+    ],
+    [
+     3800,
+     "Dudley & Daughters"
     ]
    ]
   },
@@ -1190,7 +1190,11 @@
      "Rod's Fuel"
     ],
     [
-     23000,
+     22000,
+     "HUR-L1"
+    ],
+    [
+     22000,
      "HUR-L3"
     ],
     [
@@ -1200,10 +1204,6 @@
     [
      22000,
      "HUR-L5"
-    ],
-    [
-     21000,
-     "Endgame"
     ]
    ]
   },
@@ -1264,16 +1264,12 @@
   "copper": {
    "ref": [
     [
-     4000,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     3900,
+     4200,
      "Pyro Gateway (Stanton)"
     ],
     [
-     3900,
-     "Baijini Point"
+     4100,
+     "Terra Gateway (Stanton)"
     ],
     [
      3700,
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ],
    "raw": [
@@ -1310,16 +1310,16 @@
      "Rod's Fuel"
     ],
     [
-     4000,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1374,14 +1374,6 @@
   "hephaestanite": {
    "ref": [
     [
-     6000,
-     "MIC-L5"
-    ],
-    [
-     5500,
-     "MIC-L4"
-    ],
-    [
      4800,
      "TDD Area 18"
     ],
@@ -1391,18 +1383,22 @@
     ],
     [
      4800,
+     "CRU-L4"
+    ],
+    [
+     4800,
      "TDD Orison"
+    ],
+    [
+     4800,
+     "CRU-L1"
     ]
    ]
   },
   "iron": {
    "ref": [
     [
-     3900,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     3700,
+     3800,
      "Gaslight"
     ],
     [
@@ -1416,6 +1412,10 @@
     [
      3600,
      "Endgame"
+    ],
+    [
+     3600,
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1452,8 +1452,12 @@
   "laranite": {
    "ref": [
     [
-     8900,
-     "Dudley & Daughters"
+     9200,
+     "Stanton Gateway (Nyx)"
+    ],
+    [
+     9000,
+     "CBD Lorville"
     ],
     [
      8800,
@@ -1466,10 +1470,6 @@
     [
      8700,
      "Patch City"
-    ],
-    [
-     8700,
-     "Starlight Service"
     ]
    ]
   },
@@ -1645,10 +1645,6 @@
     ],
     [
      140000,
-     "CBD Lorville"
-    ],
-    [
-     140000,
      "TDD Area 18"
     ],
     [
@@ -1658,6 +1654,10 @@
     [
      140000,
      "Rayari Kaltag"
+    ],
+    [
+     140000,
+     "Terra Mills"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-14T15:43:02+00:00"
+ "updated": "2026-12-15T12:42:57+00:00"
 }
