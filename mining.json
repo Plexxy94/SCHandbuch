@@ -1127,16 +1127,20 @@
     ],
     [
      10000,
-     "ARC-L3"
+     "TDD Orison"
     ],
     [
      10000,
-     "HUR-L3"
+     "Stanton Gateway (Nyx)"
     ]
    ]
   },
   "aluminum": {
    "ref": [
+    [
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
     [
      3900,
      "Everus Harbor"
@@ -1152,10 +1156,6 @@
     [
      3800,
      "CBD Lorville"
-    ],
-    [
-     3800,
-     "Dudley & Daughters"
     ]
    ]
   },
@@ -1195,15 +1195,15 @@
     ],
     [
      22000,
-     "HUR-L3"
-    ],
-    [
-     22000,
      "HUR-L4"
     ],
     [
      22000,
      "HUR-L5"
+    ],
+    [
+     21000,
+     "Endgame"
     ]
    ]
   },
@@ -1264,14 +1264,6 @@
   "copper": {
    "ref": [
     [
-     4200,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
-     4100,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3700,
      "TDD Area 18"
     ],
@@ -1281,7 +1273,15 @@
     ],
     [
      3700,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3700,
      "CBD Lorville"
+    ],
+    [
+     3700,
+     "Patch City"
     ]
    ],
    "raw": [
@@ -1310,16 +1310,16 @@
      "Rod's Fuel"
     ],
     [
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1383,15 +1383,15 @@
     ],
     [
      4800,
-     "CRU-L4"
-    ],
-    [
-     4800,
      "TDD Orison"
     ],
     [
      4800,
-     "CRU-L1"
+     "CRU-L5"
+    ],
+    [
+     4800,
+     "ARC-L5"
     ]
    ]
   },
@@ -1452,10 +1452,6 @@
   "laranite": {
    "ref": [
     [
-     9200,
-     "Stanton Gateway (Nyx)"
-    ],
-    [
      9000,
      "CBD Lorville"
     ],
@@ -1470,6 +1466,10 @@
     [
      8700,
      "Patch City"
+    ],
+    [
+     8700,
+     "Starlight Service"
     ]
    ]
   },
@@ -1524,8 +1524,12 @@
   "quartz": {
    "ref": [
     [
-     4900,
+     5500,
      "Stanton Gateway (Pyro)"
+    ],
+    [
+     5200,
+     "Nyx Gateway (Stanton)"
     ],
     [
      4700,
@@ -1538,10 +1542,6 @@
     [
      4400,
      "TDD Area 18"
-    ],
-    [
-     4400,
-     "TDD New Babbage"
     ]
    ]
   },
@@ -1552,7 +1552,7 @@
      "ArcCorp 141"
     ],
     [
-     89000,
+     91000,
      "ArcCorp 157"
     ],
     [
@@ -1640,10 +1640,6 @@
   "stileron": {
    "ref": [
     [
-     150000,
-     "Deakins Research"
-    ],
-    [
      140000,
      "TDD Area 18"
     ],
@@ -1658,6 +1654,10 @@
     [
      140000,
      "Terra Mills"
+    ],
+    [
+     140000,
+     "Hickes Research"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-15T12:42:57+00:00"
+ "updated": "2026-12-16T06:35:33+00:00"
 }
