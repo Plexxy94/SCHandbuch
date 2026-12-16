@@ -17,7 +17,80 @@
   ],
   "url": "https://status.robertsspaceindustries.com/"
  },
+ "videos": [
+  {
+   "title": "Star Citizen | Origin M60",
+   "url": "https://www.youtube.com/shorts/a-bs-KjlaYM",
+   "date": "2026-12-16T17:01:19+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind the Ships: Origin M60",
+   "url": "https://www.youtube.com/watch?v=tA_WeaJbqmg",
+   "date": "2026-12-16T17:00:16+00:00"
+  },
+  {
+   "title": "Star Citizen | Luminalia 2956",
+   "url": "https://www.youtube.com/shorts/t2vzPgc8UfM",
+   "date": "2026-12-10T16:14:01+00:00"
+  },
+  {
+   "title": "Star Citizen | December 2026 Monthly Bundle",
+   "url": "https://www.youtube.com/shorts/CVdk7MUNu7E",
+   "date": "2026-12-08T16:04:25+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
+   "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
+   "date": "2026-12-04T17:01:35+00:00"
+  },
+  {
+   "title": "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0",
+   "url": "https://www.youtube.com/watch?v=78nAhnbLvns",
+   "date": "2026-12-04T16:10:18+00:00"
+  },
+  {
+   "title": "Star Citizen | Gatac Hyūn - Ambience",
+   "url": "https://www.youtube.com/shorts/p9wzzgpZFgs",
+   "date": "2026-11-28T18:00:37+00:00"
+  },
+  {
+   "title": "Star Citizen | IAE2956 - See You Next Time",
+   "url": "https://www.youtube.com/shorts/xPOIizvcNS4",
+   "date": "2026-11-27T20:30:33+00:00"
+  },
+  {
+   "title": "Star Citizen | 10 From the Community: Professional Pursuits",
+   "url": "https://www.youtube.com/watch?v=Tho2qES1ZJ0",
+   "date": "2026-11-27T16:01:53+00:00"
+  },
+  {
+   "title": "Star Citizen | Drake Marauder - Galactic Gear",
+   "url": "https://www.youtube.com/shorts/fhqAFPXPVlc",
+   "date": "2026-11-27T16:01:22+00:00"
+  }
+ ],
  "commlinks": [
+  {
+   "id": 21493,
+   "title": "Behind the Ships - Origin M60",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21493-Behind-The-Ships",
+   "date": "2026-12-16T17:02:26+00:00",
+   "approx": true
+  },
+  {
+   "id": 21484,
+   "title": "Q&A: Origin M60",
+   "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21484-Q-A-Origin-M60",
+   "date": "2026-12-16T15:59:26+00:00",
+   "approx": true
+  },
+  {
+   "id": 21468,
+   "title": "Origin M60 - Still Fighting",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21468-Origin-M60",
+   "date": "2026-12-16T15:59:26+00:00",
+   "approx": true
+  },
   {
    "id": 21488,
    "title": "This Week in Star Citizen - December 14, 2026",
@@ -224,27 +297,6 @@
    "date": "2026-11-22T16:00:00+00:00"
   },
   {
-   "id": 21406,
-   "title": "IAE 2956 Argo Astronautics",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21406-IAE-2956-Argo-Astronautics",
-   "date": "2026-11-21T20:57:31+00:00",
-   "approx": true
-  },
-  {
-   "id": 21405,
-   "title": "IAE 2956 Consolidated Outland",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21405-IAE-2956-Consolidated-Outland",
-   "date": "2026-11-21T20:57:31+00:00",
-   "approx": true
-  },
-  {
-   "id": 21404,
-   "title": "IAE 2956 Greycat Industrial",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21404-IAE-2956-Greycat-Industrial",
-   "date": "2026-11-21T20:57:31+00:00",
-   "approx": true
-  },
-  {
    "id": 21403,
    "title": "IAE 2956 Grey's Market",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21403-IAE-2956-Greys-Market",
@@ -271,13 +323,6 @@
    "src": "Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-faq-choose-your-adventure",
    "date": "2026-11-10T21:00:00+00:00"
-  },
-  {
-   "id": 9574567,
-   "title": "Intergalactic Aerospace Expo 2956: Save the Date!",
-   "src": "Spectrum",
-   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/intergalactic-aerospace-expo-2956-save-the-date",
-   "date": "2026-11-06T15:40:00+00:00"
   }
  ],
  "exec": {
@@ -567,58 +612,6 @@
    }
   ]
  },
- "videos": [
-  {
-   "title": "Star Citizen | Luminalia 2956",
-   "url": "https://www.youtube.com/shorts/t2vzPgc8UfM",
-   "date": "2026-12-10T16:14:01+00:00"
-  },
-  {
-   "title": "Star Citizen | December 2026 Monthly Bundle",
-   "url": "https://www.youtube.com/shorts/CVdk7MUNu7E",
-   "date": "2026-12-08T16:04:25+00:00"
-  },
-  {
-   "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
-   "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
-   "date": "2026-12-04T17:01:35+00:00"
-  },
-  {
-   "title": "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0",
-   "url": "https://www.youtube.com/watch?v=78nAhnbLvns",
-   "date": "2026-12-04T16:10:18+00:00"
-  },
-  {
-   "title": "Star Citizen | Gatac Hyūn - Ambience",
-   "url": "https://www.youtube.com/shorts/p9wzzgpZFgs",
-   "date": "2026-11-28T18:00:37+00:00"
-  },
-  {
-   "title": "Star Citizen | IAE2956 - See You Next Time",
-   "url": "https://www.youtube.com/shorts/xPOIizvcNS4",
-   "date": "2026-11-27T20:30:33+00:00"
-  },
-  {
-   "title": "Star Citizen | 10 From the Community: Professional Pursuits",
-   "url": "https://www.youtube.com/watch?v=Tho2qES1ZJ0",
-   "date": "2026-11-27T16:01:53+00:00"
-  },
-  {
-   "title": "Star Citizen | Drake Marauder - Galactic Gear",
-   "url": "https://www.youtube.com/shorts/fhqAFPXPVlc",
-   "date": "2026-11-27T16:01:22+00:00"
-  },
-  {
-   "title": "Star Citizen | Anvil Liberator - Galactic Gear",
-   "url": "https://www.youtube.com/shorts/u3jNivUlsDU",
-   "date": "2026-11-26T20:01:32+00:00"
-  },
-  {
-   "title": "Star Citizen | RSI Galaxy - Galactic Gear",
-   "url": "https://www.youtube.com/shorts/oFTXeEU-8D8",
-   "date": "2026-11-25T16:01:57+00:00"
-  }
- ],
- "updated": "2026-12-15T12:42:55+00:00",
- "checked": "2026-12-16T06:35:32+00:00"
+ "updated": "2026-12-16T17:59:27+00:00",
+ "checked": "2026-12-16T17:59:27+00:00"
 }
