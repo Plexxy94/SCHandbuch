@@ -19,6 +19,11 @@
  },
  "videos": [
   {
+   "title": "Star Citizen | Behind the Ships - Origin M60",
+   "url": "https://www.youtube.com/shorts/n_H1aXoPPkk",
+   "date": "2026-12-16T18:00:40+00:00"
+  },
+  {
    "title": "Star Citizen | Origin M60",
    "url": "https://www.youtube.com/shorts/a-bs-KjlaYM",
    "date": "2026-12-16T17:01:19+00:00"
@@ -62,14 +67,16 @@
    "title": "Star Citizen | 10 From the Community: Professional Pursuits",
    "url": "https://www.youtube.com/watch?v=Tho2qES1ZJ0",
    "date": "2026-11-27T16:01:53+00:00"
-  },
-  {
-   "title": "Star Citizen | Drake Marauder - Galactic Gear",
-   "url": "https://www.youtube.com/shorts/fhqAFPXPVlc",
-   "date": "2026-11-27T16:01:22+00:00"
   }
  ],
  "commlinks": [
+  {
+   "id": 9581998,
+   "title": "2027 Buy Back Token Schedule",
+   "src": "Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/2027-buy-back-token-schedule",
+   "date": "2026-12-16T19:00:00+00:00"
+  },
   {
    "id": 21493,
    "title": "Behind the Ships - Origin M60",
@@ -89,6 +96,13 @@
    "title": "Origin M60 - Still Fighting",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21468-Origin-M60",
    "date": "2026-12-16T15:59:26+00:00",
+   "approx": true
+  },
+  {
+   "id": 21487,
+   "title": "Roadmap Roundup - December 16, 2026",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026",
+   "date": "2026-12-16T12:00:00+00:00",
    "approx": true
   },
   {
@@ -295,13 +309,6 @@
    "src": "Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/iae-2956-best-in-show-prizes",
    "date": "2026-11-22T16:00:00+00:00"
-  },
-  {
-   "id": 21403,
-   "title": "IAE 2956 Grey's Market",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21403-IAE-2956-Greys-Market",
-   "date": "2026-11-21T20:57:31+00:00",
-   "approx": true
   },
   {
    "id": 21455,
@@ -612,6 +619,6 @@
    }
   ]
  },
- "updated": "2026-12-16T17:59:27+00:00",
- "checked": "2026-12-16T17:59:27+00:00"
+ "updated": "2026-12-17T00:09:39+00:00",
+ "checked": "2026-12-17T00:09:39+00:00"
 }
