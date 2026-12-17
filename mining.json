@@ -1138,14 +1138,6 @@
   "aluminum": {
    "ref": [
     [
-     4300,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     4100,
-     "Port Tressler"
-    ],
-    [
      3800,
      "TDD Area 18"
     ],
@@ -1156,6 +1148,14 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "TDD Orison"
+    ],
+    [
+     3800,
+     "Stanton Gateway (Nyx)"
     ]
    ]
   },
@@ -1265,11 +1265,11 @@
    "ref": [
     [
      4700,
-     "Terra Gateway (Stanton)"
+     "Rod's Fuel"
     ],
     [
-     4700,
-     "Rod's Fuel"
+     4400,
+     "Pyro Gateway (Stanton)"
     ],
     [
      4200,
@@ -1311,11 +1311,11 @@
     ],
     [
      4100,
-     "Terra Gateway (Stanton)"
+     "Everus Harbor"
     ],
     [
-     4100,
-     "Everus Harbor"
+     3800,
+     "Terra Gateway (Stanton)"
     ],
     [
      3700,
@@ -1398,6 +1398,10 @@
   "iron": {
    "ref": [
     [
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3800,
      "Gaslight"
     ],
@@ -1412,10 +1416,6 @@
     [
      3600,
      "Endgame"
-    ],
-    [
-     3600,
-     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1528,12 +1528,12 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     5500,
-     "Pyro Gateway (Stanton)"
+     4700,
+     "Seraphim"
     ],
     [
      4700,
-     "Seraphim"
+     "Pyro Gateway (Stanton)"
     ],
     [
      4600,
@@ -1628,12 +1628,12 @@
      "Rat's Nest"
     ],
     [
-     2400,
-     "Seraphim"
+     2600,
+     "Terra Gateway (Stanton)"
     ],
     [
      2400,
-     "CBD Lorville"
+     "Seraphim"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-17T18:28:44+00:00"
+ "updated": "2026-12-17T22:50:19+00:00"
 }
