@@ -1118,6 +1118,10 @@
      "Rod's Fuel"
     ],
     [
+     11000,
+     "ARC-L4"
+    ],
+    [
      10000,
      "TDD Area 18"
     ],
@@ -1128,15 +1132,15 @@
     [
      10000,
      "CBD Lorville"
-    ],
-    [
-     10000,
-     "HUR-L4"
     ]
    ]
   },
   "aluminum": {
    "ref": [
+    [
+     4600,
+     "Port Tressler"
+    ],
     [
      4200,
      "Everus Harbor"
@@ -1152,10 +1156,6 @@
     [
      3800,
      "CBD Lorville"
-    ],
-    [
-     3800,
-     "TDD Orison"
     ]
    ]
   },
@@ -1265,11 +1265,11 @@
    "ref": [
     [
      4700,
-     "Rod's Fuel"
+     "Terra Gateway (Stanton)"
     ],
     [
-     4400,
-     "Terra Gateway (Stanton)"
+     4700,
+     "Rod's Fuel"
     ],
     [
      4200,
@@ -1310,12 +1310,12 @@
      "Orbituary"
     ],
     [
-     4000,
-     "Everus Harbor"
+     4100,
+     "Terra Gateway (Stanton)"
     ],
     [
-     3800,
-     "Terra Gateway (Stanton)"
+     4000,
+     "Everus Harbor"
     ],
     [
      3700,
@@ -1398,6 +1398,10 @@
   "iron": {
    "ref": [
     [
+     4000,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3800,
      "Gaslight"
     ],
@@ -1412,10 +1416,6 @@
     [
      3600,
      "Endgame"
-    ],
-    [
-     3600,
-     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-19T00:33:13+00:00"
+ "updated": "2026-12-19T06:17:20+00:00"
 }
