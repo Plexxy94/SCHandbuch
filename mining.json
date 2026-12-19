@@ -1114,10 +1114,6 @@
   "agricium": {
    "ref": [
     [
-     11000,
-     "Rod's Fuel"
-    ],
-    [
      10000,
      "TDD Area 18"
     ],
@@ -1132,15 +1128,15 @@
     [
      10000,
      "HUR-L3"
+    ],
+    [
+     10000,
+     "HUR-L4"
     ]
    ]
   },
   "aluminum": {
    "ref": [
-    [
-     4600,
-     "Port Tressler"
-    ],
     [
      3800,
      "TDD Area 18"
@@ -1156,6 +1152,10 @@
     [
      3800,
      "Stanton Gateway (Nyx)"
+    ],
+    [
+     3700,
+     "Dudley & Daughters"
     ]
    ]
   },
@@ -1264,16 +1264,12 @@
   "copper": {
    "ref": [
     [
-     4700,
+     4200,
      "Rod's Fuel"
     ],
     [
      4200,
      "Rat's Nest"
-    ],
-    [
-     4100,
-     "Terra Gateway (Stanton)"
     ],
     [
      3900,
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD Area 18"
+    ],
+    [
+     3700,
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1334,16 +1334,16 @@
      "HUR-L1"
     ],
     [
-     8200,
-     "Rod's Fuel"
-    ],
-    [
      7700,
      "TDD New Babbage"
     ],
     [
      7700,
      "CBD Lorville"
+    ],
+    [
+     7700,
+     "Pickers Field"
     ]
    ]
   },
@@ -1398,10 +1398,6 @@
   "iron": {
    "ref": [
     [
-     4000,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      3800,
      "Gaslight"
     ],
@@ -1416,6 +1412,10 @@
     [
      3600,
      "Endgame"
+    ],
+    [
+     3600,
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1452,6 +1452,10 @@
   "laranite": {
    "ref": [
     [
+     9700,
+     "Rod's Fuel"
+    ],
+    [
      9200,
      "TDD Area 18"
     ],
@@ -1466,10 +1470,6 @@
     [
      8800,
      "Dudley & Daughters"
-    ],
-    [
-     8700,
-     "Ruin Station"
     ]
    ]
   },
@@ -1528,7 +1528,7 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     5300,
+     4700,
      "Nyx Gateway (Stanton)"
     ],
     [
@@ -1560,7 +1560,7 @@
      "Ashland"
     ],
     [
-     77000,
+     75000,
      "Levski"
     ],
     [
@@ -1640,10 +1640,6 @@
   "stileron": {
    "ref": [
     [
-     160000,
-     "Levski"
-    ],
-    [
      140000,
      "CBD Lorville"
     ],
@@ -1658,6 +1654,10 @@
     [
      140000,
      "Rayari Kaltag"
+    ],
+    [
+     140000,
+     "Terra Mills"
     ]
    ]
   },
@@ -1769,18 +1769,18 @@
     ],
     [
      11000,
+     "Nyx Gateway (Stanton)"
+    ],
+    [
+     11000,
      "Terra Gateway (Stanton)"
     ],
     [
      11000,
      "Pyro Gateway (Stanton)"
-    ],
-    [
-     10000,
-     "TDD Area 18"
     ]
    ]
   }
  },
- "updated": "2026-12-19T13:16:01+00:00"
+ "updated": "2026-12-19T17:41:49+00:00"
 }
