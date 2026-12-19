@@ -1,17 +1,11 @@
 {
  "live": {
-  "version": "4.10.3",
-  "build": "4.10.3-LIVE.13165946",
-  "date": "2026-11-12",
-  "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21429-Star-Citizen-Alpha-4103",
+  "version": "5.0",
+  "build": "5.0.0-LIVE.13459838",
+  "date": "2026-12-18",
+  "url": "https://robertsspaceindustries.com/en/comm-link/Patch-Notes/21486-Star-Citizen-Alpha-50",
   "kind": "live"
  },
- "test": {
-  "version": "5.0",
-  "build": "13459838",
-  "date": "2026-12-17",
-  "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/190048/thread/all-waves-star-citizen-alpha-5-0-ptu-patch-notes-3",
-  "kind": "ptu"
- },
+ "test": null,
  "source": "patchnotes.json"
 }
