@@ -1114,6 +1114,10 @@
   "agricium": {
    "ref": [
     [
+     12000,
+     "ARC-L4"
+    ],
+    [
      11000,
      "Rod's Fuel"
     ],
@@ -1123,23 +1127,19 @@
     ],
     [
      10000,
-     "TDD New Babbage"
-    ],
-    [
-     10000,
-     "CBD Lorville"
-    ],
-    [
-     10000,
      "HUR-L4"
+    ],
+    [
+     10000,
+     "TDD Orison"
     ]
    ]
   },
   "aluminum": {
    "ref": [
     [
-     4200,
-     "Everus Harbor"
+     4600,
+     "Terra Gateway (Stanton)"
     ],
     [
      3800,
@@ -1268,10 +1268,6 @@
      "Rod's Fuel"
     ],
     [
-     4300,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
      4200,
      "Rat's Nest"
     ],
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD Area 18"
+    ],
+    [
+     3700,
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1335,15 +1335,15 @@
     ],
     [
      7700,
-     "TDD New Babbage"
-    ],
-    [
-     7700,
      "CBD Lorville"
     ],
     [
      7700,
      "Pickers Field"
+    ],
+    [
+     7700,
+     "Rappel"
     ]
    ]
   },
@@ -1374,8 +1374,8 @@
   "hephaestanite": {
    "ref": [
     [
-     5000,
-     "CRU-L4"
+     5400,
+     "TDD New Babbage"
     ],
     [
      4800,
@@ -1387,11 +1387,11 @@
     ],
     [
      4800,
-     "TDD Orison"
+     "CRU-L4"
     ],
     [
      4800,
-     "CRU-L1"
+     "TDD Orison"
     ]
    ]
   },
@@ -1525,10 +1525,6 @@
    "ref": [
     [
      5500,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
-     4700,
      "Nyx Gateway (Stanton)"
     ],
     [
@@ -1538,6 +1534,10 @@
     [
      4600,
      "Patch City"
+    ],
+    [
+     4500,
+     "Stanton Gateway (Pyro)"
     ],
     [
      4400,
@@ -1616,6 +1616,10 @@
   "silicon": {
    "ref": [
     [
+     3100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      2900,
      "Patch City"
     ],
@@ -1630,10 +1634,6 @@
     [
      2400,
      "Seraphim"
-    ],
-    [
-     2400,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-20T06:25:55+00:00"
+ "updated": "2026-12-20T13:24:43+00:00"
 }
