@@ -1272,11 +1272,11 @@
      "Rat's Nest"
     ],
     [
-     3900,
-     "Pyro Gateway (Stanton)"
+     3800,
+     "Terra Gateway (Stanton)"
     ],
     [
-     3900,
+     3800,
      "Baijini Point"
     ],
     [
@@ -1314,12 +1314,12 @@
      "Everus Harbor"
     ],
     [
-     3900,
-     "Terra Gateway (Stanton)"
+     3700,
+     "TDD Area 18"
     ],
     [
      3700,
-     "TDD Area 18"
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1528,7 +1528,7 @@
      "Nyx Gateway (Stanton)"
     ],
     [
-     5300,
+     5500,
      "Pyro Gateway (Stanton)"
     ],
     [
@@ -1592,7 +1592,7 @@
   "savrilium": {
    "ref": [
     [
-     155520,
+     150000,
      "The Golden Riviera"
     ],
     [
@@ -1628,12 +1628,12 @@
      "Rat's Nest"
     ],
     [
-     2400,
-     "Seraphim"
+     2600,
+     "Terra Gateway (Stanton)"
     ],
     [
      2400,
-     "CBD Lorville"
+     "Seraphim"
     ]
    ]
   },
@@ -1717,6 +1717,10 @@
     ],
     [
      9200,
+     "Starlight Service"
+    ],
+    [
+     9200,
      "ARC-L3"
     ],
     [
@@ -1726,10 +1730,6 @@
     [
      8300,
      "CBD Lorville"
-    ],
-    [
-     8300,
-     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-20T18:28:15+00:00"
+ "updated": "2026-12-20T22:27:35+00:00"
 }
