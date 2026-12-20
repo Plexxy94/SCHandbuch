@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4200,
+     "Everus Harbor"
+    ],
+    [
      3800,
      "TDD Area 18"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "Stanton Gateway (Nyx)"
-    ],
-    [
-     3700,
-     "Dudley & Daughters"
     ]
    ]
   },
@@ -1272,7 +1272,7 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     4100,
+     4200,
      "Rat's Nest"
     ],
     [
@@ -1314,7 +1314,7 @@
      "Terra Gateway (Stanton)"
     ],
     [
-     3800,
+     4100,
      "Everus Harbor"
     ],
     [
@@ -1350,8 +1350,12 @@
   "gold": {
    "ref": [
     [
-     33000,
+     31000,
      "TDD Area 18"
+    ],
+    [
+     31000,
+     "TDD Orison"
     ],
     [
      31000,
@@ -1364,15 +1368,15 @@
     [
      30000,
      "CBD Lorville"
-    ],
-    [
-     30000,
-     "ARC-L1"
     ]
    ]
   },
   "hephaestanite": {
    "ref": [
+    [
+     5000,
+     "CRU-L4"
+    ],
     [
      4800,
      "TDD Area 18"
@@ -1388,10 +1392,6 @@
     [
      4800,
      "CRU-L1"
-    ],
-    [
-     4800,
-     "ARC-L4"
     ]
    ]
   },
@@ -1456,7 +1456,7 @@
      "TDD Area 18"
     ],
     [
-     9100,
+     9200,
      "Stanton Gateway (Nyx)"
     ],
     [
@@ -1560,12 +1560,12 @@
      "Ashland"
     ],
     [
-     75000,
-     "Levski"
+     74000,
+     "The Golden Riviera"
     ],
     [
      74000,
-     "The Golden Riviera"
+     "Sacren's Plot"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-20T01:01:42+00:00"
+ "updated": "2026-12-20T06:25:55+00:00"
 }
