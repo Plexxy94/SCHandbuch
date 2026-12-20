@@ -1131,7 +1131,7 @@
     ],
     [
      10000,
-     "HUR-L3"
+     "HUR-L4"
     ]
    ]
   },
@@ -1190,16 +1190,16 @@
      "Rod's Fuel"
     ],
     [
-     23000,
-     "HUR-L3"
-    ],
-    [
      22000,
      "HUR-L1"
     ],
     [
      22000,
      "HUR-L4"
+    ],
+    [
+     22000,
+     "HUR-L5"
     ],
     [
      21000,
@@ -1209,10 +1209,6 @@
   },
   "bexalite": {
    "ref": [
-    [
-     34000,
-     "Rat's Nest"
-    ],
     [
      33000,
      "Sacren's Plot"
@@ -1228,6 +1224,10 @@
     [
      30000,
      "Patch City"
+    ],
+    [
+     30000,
+     "Jackson's Swap"
     ]
    ]
   },
@@ -1272,7 +1272,7 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     4200,
+     4100,
      "Rat's Nest"
     ],
     [
@@ -1374,10 +1374,6 @@
   "hephaestanite": {
    "ref": [
     [
-     5400,
-     "TDD New Babbage"
-    ],
-    [
      4800,
      "TDD Area 18"
     ],
@@ -1392,6 +1388,10 @@
     [
      4800,
      "CRU-L1"
+    ],
+    [
+     4800,
+     "ARC-L4"
     ]
    ]
   },
@@ -1456,12 +1456,8 @@
      "TDD Area 18"
     ],
     [
-     9200,
-     "Stanton Gateway (Nyx)"
-    ],
-    [
      9100,
-     "TDD New Babbage"
+     "Stanton Gateway (Nyx)"
     ],
     [
      8800,
@@ -1470,6 +1466,10 @@
     [
      8700,
      "Ruin Station"
+    ],
+    [
+     8700,
+     "Patch City"
     ]
    ]
   },
@@ -1640,6 +1640,14 @@
   "stileron": {
    "ref": [
     [
+     160000,
+     "Levski"
+    ],
+    [
+     150000,
+     "Deakins Research"
+    ],
+    [
      140000,
      "CBD Lorville"
     ],
@@ -1650,14 +1658,6 @@
     [
      140000,
      "TDD New Babbage"
-    ],
-    [
-     140000,
-     "Rayari Kaltag"
-    ],
-    [
-     140000,
-     "Terra Mills"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-19T21:23:48+00:00"
+ "updated": "2026-12-20T01:01:42+00:00"
 }
