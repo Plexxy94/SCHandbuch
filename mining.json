@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     3900,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3800,
      "TDD Area 18"
     ],
@@ -1148,10 +1152,6 @@
     [
      3800,
      "CBD Lorville"
-    ],
-    [
-     3800,
-     "Port Tressler"
     ],
     [
      3800,
@@ -1210,7 +1210,7 @@
   "bexalite": {
    "ref": [
     [
-     33000,
+     34000,
      "Sacren's Plot"
     ],
     [
@@ -1264,16 +1264,16 @@
   "copper": {
    "ref": [
     [
+     4500,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      4300,
      "Rod's Fuel"
     ],
     [
      4200,
      "Rat's Nest"
-    ],
-    [
-     3800,
-     "Terra Gateway (Stanton)"
     ],
     [
      3800,
@@ -1310,21 +1310,25 @@
      "Orbituary"
     ],
     [
+     4100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      3900,
      "Everus Harbor"
     ],
     [
      3700,
      "TDD Area 18"
-    ],
-    [
-     3700,
-     "TDD New Babbage"
     ]
    ]
   },
   "diamond": {
    "ref": [
+    [
+     9700,
+     "HUR-L1"
+    ],
     [
      8600,
      "ARC-L5"
@@ -1340,10 +1344,6 @@
     [
      7700,
      "CBD Lorville"
-    ],
-    [
-     7700,
-     "Pickers Field"
     ]
    ]
   },
@@ -1399,6 +1399,10 @@
    "ref": [
     [
      3900,
+     "Terra Gateway (Stanton)"
+    ],
+    [
+     3900,
      "Endgame"
     ],
     [
@@ -1412,10 +1416,6 @@
     [
      3600,
      "Dudley & Daughters"
-    ],
-    [
-     3500,
-     "PSS Alpha"
     ]
    ],
    "raw": [
@@ -1469,7 +1469,7 @@
     ],
     [
      8700,
-     "Patch City"
+     "Starlight Service"
     ]
    ]
   },
@@ -1524,11 +1524,7 @@
   "quartz": {
    "ref": [
     [
-     5500,
-     "Nyx Gateway (Stanton)"
-    ],
-    [
-     5500,
+     4900,
      "Pyro Gateway (Stanton)"
     ],
     [
@@ -1542,6 +1538,10 @@
     [
      4500,
      "Stanton Gateway (Pyro)"
+    ],
+    [
+     4400,
+     "TDD Area 18"
     ]
    ]
   },
@@ -1616,6 +1616,10 @@
   "silicon": {
    "ref": [
     [
+     3100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      2900,
      "Patch City"
     ],
@@ -1626,10 +1630,6 @@
     [
      2600,
      "Rat's Nest"
-    ],
-    [
-     2600,
-     "Terra Gateway (Stanton)"
     ],
     [
      2400,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-21T08:59:32+00:00"
+ "updated": "2026-12-21T19:03:53+00:00"
 }
