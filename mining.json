@@ -1138,10 +1138,6 @@
   "aluminum": {
    "ref": [
     [
-     4200,
-     "Everus Harbor"
-    ],
-    [
      3800,
      "TDD Area 18"
     ],
@@ -1152,6 +1148,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "Port Tressler"
     ],
     [
      3800,
@@ -1223,11 +1223,11 @@
     ],
     [
      30000,
-     "Jackson's Swap"
+     "Endgame"
     ],
     [
      30000,
-     "Dudley & Daughters"
+     "Jackson's Swap"
     ]
    ]
   },
@@ -1310,16 +1310,16 @@
      "Orbituary"
     ],
     [
+     3900,
+     "Everus Harbor"
+    ],
+    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
-    ],
-    [
-     3700,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1378,6 +1378,10 @@
      "MIC-L5"
     ],
     [
+     5600,
+     "CRU-L4"
+    ],
+    [
      5200,
      "MIC-L4"
     ],
@@ -1388,15 +1392,15 @@
     [
      4800,
      "TDD New Babbage"
-    ],
-    [
-     4800,
-     "CBD Lorville"
     ]
    ]
   },
   "iron": {
    "ref": [
+    [
+     3900,
+     "Endgame"
+    ],
     [
      3600,
      "Rod's Fuel"
@@ -1404,10 +1408,6 @@
     [
      3600,
      "Megumi"
-    ],
-    [
-     3600,
-     "Endgame"
     ],
     [
      3600,
@@ -1552,12 +1552,12 @@
      "ArcCorp 141"
     ],
     [
-     91000,
-     "ArcCorp 157"
-    ],
-    [
      84000,
      "Ashland"
+    ],
+    [
+     82000,
+     "ArcCorp 157"
     ],
     [
      74000,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-21T02:11:46+00:00"
+ "updated": "2026-12-21T08:59:32+00:00"
 }
