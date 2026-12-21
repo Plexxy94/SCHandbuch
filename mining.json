@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4200,
+     "Everus Harbor"
+    ],
+    [
      3800,
      "TDD Area 18"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "Stanton Gateway (Nyx)"
-    ],
-    [
-     3700,
-     "Dudley & Daughters"
     ]
    ]
   },
@@ -1310,16 +1310,16 @@
      "Orbituary"
     ],
     [
-     4100,
-     "Everus Harbor"
-    ],
-    [
      3700,
      "TDD Area 18"
     ],
     [
      3700,
      "TDD New Babbage"
+    ],
+    [
+     3700,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1720,16 +1720,16 @@
      "Starlight Service"
     ],
     [
-     9200,
-     "ARC-L3"
-    ],
-    [
      8300,
      "TDD Area 18"
     ],
     [
      8300,
      "CBD Lorville"
+    ],
+    [
+     8300,
+     "Ruin Station"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-20T22:27:35+00:00"
+ "updated": "2026-12-21T02:11:46+00:00"
 }
