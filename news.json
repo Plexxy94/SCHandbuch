@@ -129,7 +129,7 @@
  "issues": {
   "title": "Star Citizen Alpha 5.0 Known Issues",
   "url": "https://support.robertsspaceindustries.com/hc/en-us/articles/360056254754-Star-Citizen-Alpha-5-0-Known-Issues",
-  "updated": "2026-12-19T04:51:06Z",
+  "updated": "2026-12-21T20:30:24Z",
   "cats": [
    {
     "name": "Technical Issues",
@@ -300,9 +300,15 @@
     "name": "Inventory and Item Issues",
     "items": [
      {
+      "t": "Unable to Remove Undersuits and Clothing",
+      "id": "h_01MAD4B33JVR1ZQTBW5VQ532QT",
+      "wa": true
+     },
+     {
       "t": "The Bosco Weapon Display Rack is Gray",
       "id": "h_01M1F5K17B1X2SM9A5HPFCNQXS",
-      "wa": true
+      "wa": true,
+      "new": true
      },
      {
       "t": "Hand-Held Items Are Gone When Returning to the Game",
@@ -403,6 +409,6 @@
    }
   ]
  },
- "updated": "2026-12-21T19:02:53+00:00",
- "checked": "2026-12-21T19:02:53+00:00"
+ "updated": "2026-12-22T01:29:31+00:00",
+ "checked": "2026-12-22T01:29:31+00:00"
 }
