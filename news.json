@@ -19,6 +19,16 @@
  },
  "videos": [
   {
+   "title": "Star Citizen | Alpha 5.0 New Horizons Trailer",
+   "url": "https://www.youtube.com/shorts/cUnuP3orTQQ",
+   "date": "2026-12-22T16:12:30+00:00"
+  },
+  {
+   "title": "Star Citizen | Alpha 5.0: New Horizons",
+   "url": "https://www.youtube.com/watch?v=TTbwaB1udaI",
+   "date": "2026-12-22T16:00:17+00:00"
+  },
+  {
    "title": "Star Citizen | Behind the Ships - Origin M60",
    "url": "https://www.youtube.com/shorts/n_H1aXoPPkk",
    "date": "2026-12-16T18:00:40+00:00"
@@ -57,19 +67,51 @@
    "title": "Star Citizen | Gatac Hyūn - Ambience",
    "url": "https://www.youtube.com/shorts/p9wzzgpZFgs",
    "date": "2026-11-28T18:00:37+00:00"
-  },
-  {
-   "title": "Star Citizen | IAE2956 - See You Next Time",
-   "url": "https://www.youtube.com/shorts/xPOIizvcNS4",
-   "date": "2026-11-27T20:30:33+00:00"
-  },
-  {
-   "title": "Star Citizen | 10 From the Community: Professional Pursuits",
-   "url": "https://www.youtube.com/watch?v=Tho2qES1ZJ0",
-   "date": "2026-11-27T16:01:53+00:00"
   }
  ],
  "commlinks": [
+  {
+   "id": 21483,
+   "title": "Q&A: Alpha 5.0 New Features & Content",
+   "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21483-Q-A-Alpha-50-New-Features-Content",
+   "date": "2026-12-22T16:12:53+00:00",
+   "approx": true
+  },
+  {
+   "id": 21475,
+   "title": "Traveler's Guide to the Galaxy: Nyx I",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21475-Travelers-Guide-To-The-Galaxy-Nyx-I",
+   "date": "2026-12-22T16:10:53+00:00",
+   "approx": true
+  },
+  {
+   "id": 21460,
+   "title": "Alpha 5.0: New Horizons - The Future of Nyx",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21460-Alpha-50-New-Horizons",
+   "date": "2026-12-22T16:01:53+00:00",
+   "approx": true
+  },
+  {
+   "id": 21306,
+   "title": "Anvil HM6 Auxilia - Uphold & Outlast",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21306-Anvil-HM6-Auxilia",
+   "date": "2026-12-22T16:01:53+00:00",
+   "approx": true
+  },
+  {
+   "id": 21305,
+   "title": "Greycat MFC - Adventure Is What You Make It",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21305-Greycat-MFC",
+   "date": "2026-12-22T16:01:53+00:00",
+   "approx": true
+  },
+  {
+   "id": 9582580,
+   "title": "Alpha 5.0 - New Horizons",
+   "src": "Spectrum",
+   "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/alpha-5-0-new-horizons",
+   "date": "2026-12-22T15:59:00+00:00"
+  },
   {
    "id": 21503,
    "title": "This Week in Star Citizen - December 21, 2026",
@@ -255,27 +297,6 @@
    "approx": true
   },
   {
-   "id": 21400,
-   "title": "IAE 2956 Kruger Intergalactic",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21400-IAE-2956-Kruger-Intergalactic",
-   "date": "2026-11-22T08:58:50+00:00",
-   "approx": true
-  },
-  {
-   "id": 21398,
-   "title": "IAE 2956 Aegis Dynamics",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21398-IAE-2956-Aegis-Dynamics",
-   "date": "2026-11-22T08:58:50+00:00",
-   "approx": true
-  },
-  {
-   "id": 21397,
-   "title": "IAE 2956 Aopoa",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21397-IAE-2956-Aopoa",
-   "date": "2026-11-22T08:58:50+00:00",
-   "approx": true
-  },
-  {
    "id": 21396,
    "title": "IAE 2956 Banu",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21396-IAE-2956-Banu",
@@ -286,13 +307,6 @@
    "id": 21395,
    "title": "IAE 2956 Esperia",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21395-IAE-2956-Esperia",
-   "date": "2026-11-22T08:58:50+00:00",
-   "approx": true
-  },
-  {
-   "id": 21394,
-   "title": "IAE 2956 Gatac Manufacture",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21394-IAE-2956-Gatac-Manufacture",
    "date": "2026-11-22T08:58:50+00:00",
    "approx": true
   },
@@ -314,13 +328,6 @@
    "id": 21391,
    "title": "IAE 2956 Farewell",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21391-IAE-2956-Farewell",
-   "date": "2026-11-22T08:58:50+00:00",
-   "approx": true
-  },
-  {
-   "id": 21349,
-   "title": "Gatac Hyūn - Wealth in Opportunity",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21349-Gatac-Hy-n",
    "date": "2026-11-22T08:58:50+00:00",
    "approx": true
   },
@@ -619,6 +626,6 @@
    }
   ]
  },
- "updated": "2026-12-22T08:58:51+00:00",
- "checked": "2026-12-22T08:58:51+00:00"
+ "updated": "2026-12-22T16:50:54+00:00",
+ "checked": "2026-12-22T16:50:54+00:00"
 }
