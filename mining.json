@@ -1155,7 +1155,7 @@
     ],
     [
      3800,
-     "Stanton Gateway (Nyx)"
+     "TDD Orison"
     ]
    ]
   },
@@ -1355,10 +1355,6 @@
     ],
     [
      31000,
-     "TDD Orison"
-    ],
-    [
-     31000,
      "Pyro Gateway (Nyx)"
     ],
     [
@@ -1368,6 +1364,10 @@
     [
      30000,
      "CBD Lorville"
+    ],
+    [
+     30000,
+     "ARC-L1"
     ]
    ]
   },
@@ -1456,6 +1456,10 @@
      "Stanton Gateway (Nyx)"
     ],
     [
+     9100,
+     "TDD Orison"
+    ],
+    [
      8800,
      "Dudley & Daughters"
     ],
@@ -1466,10 +1470,6 @@
     [
      8700,
      "Rod's Fuel"
-    ],
-    [
-     8700,
-     "Starlight Service"
     ]
    ]
   },
@@ -1664,12 +1664,12 @@
   "taranite": {
    "ref": [
     [
-     28000,
-     "TDD New Babbage"
+     29000,
+     "TDD Orison"
     ],
     [
      28000,
-     "TDD Orison"
+     "TDD New Babbage"
     ],
     [
      28000,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-22T01:29:35+00:00"
+ "updated": "2026-12-22T08:58:52+00:00"
 }
