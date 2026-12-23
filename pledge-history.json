@@ -3443,5 +3443,64 @@
   "name": "M60",
   "k": "new",
   "new": 110
+ },
+ {
+  "d": "2026-12-23",
+  "id": 141,
+  "name": "600i Explorer",
+  "k": "sku+",
+  "sku": 13086,
+  "title": "Standard Edition",
+  "new": 475
+ },
+ {
+  "d": "2026-12-23",
+  "id": 223,
+  "name": "400i",
+  "k": "sku+",
+  "sku": 16729,
+  "title": "Warbond Edition",
+  "new": 230
+ },
+ {
+  "d": "2026-12-23",
+  "id": 234,
+  "name": "C1 Spirit",
+  "k": "sku+",
+  "sku": 16858,
+  "title": "Warbond Edition",
+  "new": 115
+ },
+ {
+  "d": "2026-12-23",
+  "id": 251,
+  "name": "Zeus Mk II ES",
+  "k": "sku+",
+  "sku": 17417,
+  "title": "Standard Edition",
+  "new": 175
+ },
+ {
+  "d": "2026-12-23",
+  "id": 257,
+  "name": "Zeus Mk II CL",
+  "k": "sku+",
+  "sku": 17420,
+  "title": "Standard Edition",
+  "new": 175
+ },
+ {
+  "d": "2026-12-23",
+  "id": 323,
+  "name": "HM6 Auxilia",
+  "k": "new",
+  "new": 100
+ },
+ {
+  "d": "2026-12-23",
+  "id": 324,
+  "name": "MFC",
+  "k": "new",
+  "new": 50
  }
 ]

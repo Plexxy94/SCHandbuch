@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22T14:26:13+00:00",
+ "checked": "2026-12-23T14:07:31+00:00",
  "threads": 20,
  "errors": [],
  "hits": [
@@ -41,14 +41,38 @@
  ],
  "warbond": [
   {
+   "ship": "400i",
+   "mfr": "Origin Jumpworks",
+   "msrp": 250,
+   "wb": 230,
+   "from": "Defender",
+   "from_msrp": 220,
+   "ccu": 10,
+   "value": 30,
+   "saving": 20,
+   "new": true
+  },
+  {
+   "ship": "C1 Spirit",
+   "mfr": "Crusader Industries",
+   "msrp": 125,
+   "wb": 115,
+   "from": "Cutlass Black",
+   "from_msrp": 110,
+   "ccu": 5,
+   "value": 15,
+   "saving": 10,
+   "new": true
+  },
+  {
    "ship": "Liberator",
    "mfr": "Anvil Aerospace",
    "msrp": 600,
    "wb": 525,
-   "from": "Galaxy",
-   "from_msrp": 400,
-   "ccu": 125,
-   "value": 200,
+   "from": "600i Explorer",
+   "from_msrp": 475,
+   "ccu": 50,
+   "value": 125,
    "saving": 75,
    "new": false
   },
