@@ -1272,16 +1272,16 @@
      "Rat's Nest"
     ],
     [
+     3900,
+     "Stanton Gateway (Pyro)"
+    ],
+    [
      3800,
      "Baijini Point"
     ],
     [
      3700,
      "TDD Area 18"
-    ],
-    [
-     3700,
-     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1374,10 +1374,6 @@
   "hephaestanite": {
    "ref": [
     [
-     5200,
-     "MIC-L4"
-    ],
-    [
      4800,
      "TDD Area 18"
     ],
@@ -1392,6 +1388,10 @@
     [
      4800,
      "TDD Orison"
+    ],
+    [
+     4800,
+     "CRU-L1"
     ]
    ]
   },
@@ -1524,16 +1524,16 @@
   "quartz": {
    "ref": [
     [
+     5500,
+     "Stanton Gateway (Pyro)"
+    ],
+    [
      4700,
      "Seraphim"
     ],
     [
      4600,
      "Patch City"
-    ],
-    [
-     4500,
-     "Stanton Gateway (Pyro)"
     ],
     [
      4400,
@@ -1673,15 +1673,15 @@
     ],
     [
      28000,
+     "Fallow Field"
+    ],
+    [
+     28000,
      "Levski"
     ],
     [
      27000,
      "TDD Area 18"
-    ],
-    [
-     27000,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1716,10 +1716,6 @@
      "Megumi"
     ],
     [
-     9200,
-     "Starlight Service"
-    ],
-    [
      8300,
      "TDD Area 18"
     ],
@@ -1730,6 +1726,10 @@
     [
      8300,
      "Ruin Station"
+    ],
+    [
+     8300,
+     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-23T02:26:42+00:00"
+ "updated": "2026-12-23T10:11:30+00:00"
 }
