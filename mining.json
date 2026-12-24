@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      4000,
      "Dudley & Daughters"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "CBD Lorville"
-    ],
-    [
-     3800,
-     "TDD Orison"
     ]
    ]
   },
@@ -1218,16 +1218,16 @@
      "Rat's Nest"
     ],
     [
-     32000,
-     "The Golden Riviera"
-    ],
-    [
      30000,
      "Rod's Fuel"
     ],
     [
      30000,
      "Endgame"
+    ],
+    [
+     30000,
+     "Jackson's Swap"
     ]
    ]
   },
@@ -1268,12 +1268,12 @@
      "Rod's Fuel"
     ],
     [
-     4200,
-     "Rat's Nest"
+     4400,
+     "Stanton Gateway (Pyro)"
     ],
     [
-     4100,
-     "Terra Gateway (Stanton)"
+     4200,
+     "Rat's Nest"
     ],
     [
      4100,
@@ -1281,7 +1281,7 @@
     ],
     [
      3900,
-     "Baijini Point"
+     "Terra Gateway (Stanton)"
     ]
    ],
    "raw": [
@@ -1456,6 +1456,10 @@
      "Rod's Fuel"
     ],
     [
+     9100,
+     "TDD Orison"
+    ],
+    [
      8900,
      "TDD Area 18"
     ],
@@ -1466,10 +1470,6 @@
     [
      8700,
      "Ruin Station"
-    ],
-    [
-     8700,
-     "Patch City"
     ]
    ]
   },
@@ -1524,7 +1524,7 @@
   "quartz": {
    "ref": [
     [
-     5500,
+     5300,
      "Stanton Gateway (Pyro)"
     ],
     [
@@ -1620,16 +1620,16 @@
      "Patch City"
     ],
     [
-     2900,
-     "Terra Gateway (Stanton)"
-    ],
-    [
      2600,
      "Gaslight"
     ],
     [
      2600,
      "Rat's Nest"
+    ],
+    [
+     2400,
+     "Terra Gateway (Stanton)"
     ],
     [
      2400,
@@ -1644,6 +1644,10 @@
      "Deakins Research"
     ],
     [
+     150000,
+     "Levski"
+    ],
+    [
      140000,
      "CBD Lorville"
     ],
@@ -1654,22 +1658,18 @@
     [
      140000,
      "TDD New Babbage"
-    ],
-    [
-     140000,
-     "Rayari Kaltag"
     ]
    ]
   },
   "taranite": {
    "ref": [
     [
-     28000,
-     "TDD New Babbage"
+     29000,
+     "TDD Orison"
     ],
     [
      28000,
-     "TDD Orison"
+     "TDD New Babbage"
     ],
     [
      28000,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-24T11:33:02+00:00"
+ "updated": "2026-12-24T18:48:27+00:00"
 }

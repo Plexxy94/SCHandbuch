@@ -19,6 +19,11 @@
  },
  "videos": [
   {
+   "title": "Star Citizen | Inside CIG: The Genesis of Alpha 5.0",
+   "url": "https://www.youtube.com/watch?v=m_tukTfU-pk",
+   "date": "2026-12-24T15:59:24+00:00"
+  },
+  {
    "title": "Star Citizen | Anvil Auxilla",
    "url": "https://www.youtube.com/shorts/eBXrkcCBtUg",
    "date": "2026-12-23T17:00:36+00:00"
@@ -62,14 +67,16 @@
    "title": "Star Citizen | Behind The Ships - Ground Vehicles in Alpha 5",
    "url": "https://www.youtube.com/shorts/x7_xBfE1Hmw",
    "date": "2026-12-04T17:01:35+00:00"
-  },
-  {
-   "title": "Star Citizen | Behind the Ships: Ground Vehicles in Alpha 5.0",
-   "url": "https://www.youtube.com/watch?v=78nAhnbLvns",
-   "date": "2026-12-04T16:10:18+00:00"
   }
  ],
  "commlinks": [
+  {
+   "id": 21504,
+   "title": "Inside CIG: The Genesis of Alpha 5.0",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21504-Inside-CIG-The-Genesis-Of-Alpha-50",
+   "date": "2026-12-24T15:48:24+00:00",
+   "approx": true
+  },
   {
    "id": 21492,
    "title": "Drake Corsair & Greycat MFC - Social Media Giveaway",
@@ -288,13 +295,6 @@
    "id": 21448,
    "title": "Q&A: IAE 2956 New Ships",
    "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships",
-   "date": "2026-11-23T23:01:29+00:00",
-   "approx": true
-  },
-  {
-   "id": 21396,
-   "title": "IAE 2956 Banu",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21396-IAE-2956-Banu",
    "date": "2026-11-23T23:01:29+00:00",
    "approx": true
   },
@@ -628,6 +628,6 @@
    }
   ]
  },
- "updated": "2026-12-23T23:01:32+00:00",
- "checked": "2026-12-24T11:33:01+00:00"
+ "updated": "2026-12-24T18:48:26+00:00",
+ "checked": "2026-12-24T18:48:26+00:00"
 }
