@@ -71,6 +71,13 @@
  ],
  "commlinks": [
   {
+   "id": 21505,
+   "title": "Letter From The Chairman",
+   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21505-Letter-From-The-Chairman",
+   "date": "2026-12-24T19:29:18+00:00",
+   "approx": true
+  },
+  {
    "id": 21504,
    "title": "Inside CIG: The Genesis of Alpha 5.0",
    "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21504-Inside-CIG-The-Genesis-Of-Alpha-50",
@@ -295,13 +302,6 @@
    "id": 21448,
    "title": "Q&A: IAE 2956 New Ships",
    "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships",
-   "date": "2026-11-23T23:01:29+00:00",
-   "approx": true
-  },
-  {
-   "id": 21395,
-   "title": "IAE 2956 Esperia",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21395-IAE-2956-Esperia",
    "date": "2026-11-23T23:01:29+00:00",
    "approx": true
   },
@@ -628,6 +628,6 @@
    }
   ]
  },
- "updated": "2026-12-24T18:48:26+00:00",
- "checked": "2026-12-24T18:48:26+00:00"
+ "updated": "2026-12-24T23:29:21+00:00",
+ "checked": "2026-12-24T23:29:21+00:00"
 }
