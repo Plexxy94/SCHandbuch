@@ -1114,10 +1114,6 @@
   "agricium": {
    "ref": [
     [
-     11000,
-     "ARC-L3"
-    ],
-    [
      10000,
      "TDD Area 18"
     ],
@@ -1132,11 +1128,19 @@
     [
      10000,
      "HUR-L3"
+    ],
+    [
+     10000,
+     "HUR-L4"
     ]
    ]
   },
   "aluminum": {
    "ref": [
+    [
+     4600,
+     "Port Tressler"
+    ],
     [
      4100,
      "Terra Gateway (Stanton)"
@@ -1146,16 +1150,12 @@
      "Dudley & Daughters"
     ],
     [
+     3900,
+     "Everus Harbor"
+    ],
+    [
      3800,
      "TDD Area 18"
-    ],
-    [
-     3800,
-     "TDD New Babbage"
-    ],
-    [
-     3800,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1211,11 +1211,11 @@
    "ref": [
     [
      34000,
-     "Sacren's Plot"
+     "Rat's Nest"
     ],
     [
-     32000,
-     "Rat's Nest"
+     34000,
+     "Sacren's Plot"
     ],
     [
      30000,
@@ -1387,11 +1387,11 @@
     ],
     [
      4800,
-     "ARC-L5"
+     "CRU-L1"
     ],
     [
      4800,
-     "HUR-L5"
+     "CRU-L5"
     ]
    ]
   },
@@ -1453,6 +1453,10 @@
    "ref": [
     [
      9100,
+     "TDD New Babbage"
+    ],
+    [
+     9100,
      "TDD Orison"
     ],
     [
@@ -1466,10 +1470,6 @@
     [
      8700,
      "Ruin Station"
-    ],
-    [
-     8700,
-     "Patch City"
     ]
    ]
   },
@@ -1548,12 +1548,12 @@
   "riccite": {
    "ref": [
     [
-     91000,
-     "ArcCorp 141"
+     84000,
+     "Ashland"
     ],
     [
      84000,
-     "Ashland"
+     "ArcCorp 141"
     ],
     [
      82000,
@@ -1712,6 +1712,10 @@
   "titanium": {
    "ref": [
     [
+     9200,
+     "ARC-L3"
+    ],
+    [
      8300,
      "TDD Area 18"
     ],
@@ -1726,10 +1730,6 @@
     [
      8300,
      "Ruin Station"
-    ],
-    [
-     8300,
-     "Checkmate"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-24T23:29:22+00:00"
+ "updated": "2026-12-25T06:09:18+00:00"
 }
