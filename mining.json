@@ -1142,20 +1142,20 @@
      "Port Tressler"
     ],
     [
-     4100,
-     "Terra Gateway (Stanton)"
+     4200,
+     "Everus Harbor"
     ],
     [
      4000,
      "Dudley & Daughters"
     ],
     [
-     3900,
-     "Everus Harbor"
+     3800,
+     "TDD Area 18"
     ],
     [
      3800,
-     "TDD Area 18"
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1281,7 +1281,7 @@
     ],
     [
      3900,
-     "Terra Gateway (Stanton)"
+     "Baijini Point"
     ]
    ],
    "raw": [
@@ -1379,6 +1379,10 @@
     ],
     [
      4800,
+     "TDD Area 18"
+    ],
+    [
+     4800,
      "CBD Lorville"
     ],
     [
@@ -1388,10 +1392,6 @@
     [
      4800,
      "CRU-L1"
-    ],
-    [
-     4800,
-     "CRU-L5"
     ]
    ]
   },
@@ -1524,7 +1524,7 @@
   "quartz": {
    "ref": [
     [
-     5300,
+     5400,
      "Stanton Gateway (Pyro)"
     ],
     [
@@ -1560,12 +1560,12 @@
      "ArcCorp 157"
     ],
     [
-     74000,
-     "The Golden Riviera"
+     77000,
+     "Levski"
     ],
     [
      74000,
-     "Sacren's Plot"
+     "The Golden Riviera"
     ]
    ]
   },
@@ -1640,12 +1640,12 @@
   "stileron": {
    "ref": [
     [
-     150000,
-     "Deakins Research"
+     160000,
+     "Levski"
     ],
     [
      150000,
-     "Levski"
+     "Deakins Research"
     ],
     [
      140000,
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-25T06:09:18+00:00"
+ "updated": "2026-12-25T13:54:18+00:00"
 }
