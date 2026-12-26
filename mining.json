@@ -1114,10 +1114,6 @@
   "agricium": {
    "ref": [
     [
-     11000,
-     "ARC-L4"
-    ],
-    [
      10000,
      "TDD Area 18"
     ],
@@ -1132,15 +1128,15 @@
     [
      10000,
      "HUR-L3"
+    ],
+    [
+     10000,
+     "HUR-L4"
     ]
    ]
   },
   "aluminum": {
    "ref": [
-    [
-     4200,
-     "Everus Harbor"
-    ],
     [
      4000,
      "Dudley & Daughters"
@@ -1156,6 +1152,10 @@
     [
      3800,
      "CBD Lorville"
+    ],
+    [
+     3800,
+     "TDD Orison"
     ]
    ]
   },
@@ -1218,16 +1218,16 @@
      "Sacren's Plot"
     ],
     [
+     32000,
+     "The Golden Riviera"
+    ],
+    [
      30000,
      "Rod's Fuel"
     ],
     [
      30000,
      "Patch City"
-    ],
-    [
-     30000,
-     "Endgame"
     ]
    ]
   },
@@ -1398,16 +1398,12 @@
   "iron": {
    "ref": [
     [
-     3900,
-     "Endgame"
-    ],
-    [
-     3800,
-     "Gaslight"
+     3700,
+     "Terra Gateway (Stanton)"
     ],
     [
      3700,
-     "Terra Gateway (Stanton)"
+     "Gaslight"
     ],
     [
      3600,
@@ -1416,6 +1412,10 @@
     [
      3600,
      "Megumi"
+    ],
+    [
+     3600,
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-26T18:09:24+00:00"
+ "updated": "2026-12-26T21:55:22+00:00"
 }

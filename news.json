@@ -71,20 +71,6 @@
  ],
  "commlinks": [
   {
-   "id": 21505,
-   "title": "Letter From The Chairman",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21505-Letter-From-The-Chairman",
-   "date": "2026-12-24T18:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21504,
-   "title": "Inside CIG: The Genesis of Alpha 5.0",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21504-Inside-CIG-The-Genesis-Of-Alpha-50",
-   "date": "2026-12-24T15:54:16+00:00",
-   "approx": true
-  },
-  {
    "id": 21492,
    "title": "Drake Corsair & Greycat MFC - Social Media Giveaway",
    "url": "https://robertsspaceindustries.com/en/drake-corsair-giveaway-rules",
@@ -101,83 +87,6 @@
    "date": "2026-12-22T15:59:00+00:00"
   },
   {
-   "id": 21483,
-   "title": "Q&A: Alpha 5.0 New Features & Content",
-   "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21483-Q-A-Alpha-50-New-Features-Content",
-   "date": "2026-12-22T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21475,
-   "title": "Traveler's Guide to the Galaxy: Nyx I",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21475-Travelers-Guide-To-The-Galaxy-Nyx-I",
-   "date": "2026-12-22T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21460,
-   "title": "Alpha 5.0: New Horizons - The Future of Nyx",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21460-Alpha-50-New-Horizons",
-   "date": "2026-12-22T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21306,
-   "title": "Anvil HM6 Auxilia - Uphold & Outlast",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21306-Anvil-HM6-Auxilia",
-   "date": "2026-12-22T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21305,
-   "title": "Greycat MFC - Adventure Is What You Make It",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21305-Greycat-MFC",
-   "date": "2026-12-22T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21503,
-   "title": "This Week in Star Citizen - December 21, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21503-This-Week-In-Star-Citizen",
-   "date": "2026-12-21T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21500,
-   "title": "Introducing Telemetry & StarDeck",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21500-Introducing-Telemetry-StarDeck",
-   "date": "2026-12-18T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21495,
-   "title": "Jump Point Now Available! - ISSUE: 14 06 - It’s Beginning to Look Like Luminalia",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21495-Jump-Point-Now-Available",
-   "date": "2026-12-18T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21493,
-   "title": "Behind the Ships - Origin M60",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21493-Behind-The-Ships",
-   "date": "2026-12-18T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21484,
-   "title": "Q&A: Origin M60",
-   "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21484-Q-A-Origin-M60",
-   "date": "2026-12-18T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21468,
-   "title": "Origin M60 - Still Fighting",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21468-Origin-M60",
-   "date": "2026-12-18T13:54:16+00:00",
-   "approx": true
-  },
-  {
    "id": 9582838,
    "title": "Alpha 5.0 will be moving to LIVE today, Friday, December 18",
    "src": "Spectrum",
@@ -190,34 +99,6 @@
    "src": "Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/2027-buy-back-token-schedule",
    "date": "2026-12-16T19:00:00+00:00"
-  },
-  {
-   "id": 21487,
-   "title": "Roadmap Roundup - December 16, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21487-Roadmap-Roundup-December-16-2026",
-   "date": "2026-12-16T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21488,
-   "title": "This Week in Star Citizen - December 14, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21488-This-Week-In-Star-Citizen",
-   "date": "2026-12-14T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21461,
-   "title": "Luminalia 2956 - Glow & Behold",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21461-Luminalia-2956",
-   "date": "2026-12-11T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 20943,
-   "title": "Monthly Store Bundle 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/20943-Monthly-Store-Bundle-2026",
-   "date": "2026-12-11T13:54:16+00:00",
-   "approx": true
   },
   {
    "id": 21463,
@@ -236,102 +117,11 @@
    "date": "2026-12-10T15:58:00+00:00"
   },
   {
-   "id": 21481,
-   "title": "This Week in Star Citizen - December 7, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21481-This-Week-In-Star-Citizen",
-   "date": "2026-12-07T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21478,
-   "title": "Behind the Ships - Ground Vehicles in Alpha 5.0",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21478-Behind-The-Ships",
-   "date": "2026-12-04T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21470,
-   "title": "Twitch Drops: Luminalia 2956",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21470-Twitch-Drops-Luminalia-2956",
-   "date": "2026-12-04T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21312,
-   "title": "December 2026 Subscriber Promotions",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21312-December-2026-Subscriber-Promotions",
-   "date": "2026-12-04T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21469,
-   "title": "Roadmap Roundup - December 2, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21469-Roadmap-Roundup-December-2-2026",
-   "date": "2026-12-02T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21467,
-   "title": "This Week in Star Citizen - November 30, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21467-This-Week-In-Star-Citizen",
-   "date": "2026-11-30T12:00:00+00:00",
-   "approx": true
-  },
-  {
-   "id": 21466,
-   "title": "10 From the Community - Professional Pursuits",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21466-10-From-The-Community",
-   "date": "2026-11-25T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21462,
-   "title": "Behind the Ships - Gatac Hyūn",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21462-Behind-The-Ships",
-   "date": "2026-11-25T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21448,
-   "title": "Q&A: IAE 2956 New Ships",
-   "url": "https://robertsspaceindustries.com/en/comm-link/engineering/21448-Q-A-IAE-2956-New-Ships",
-   "date": "2026-11-25T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21393,
-   "title": "IAE 2956 Best In Show",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21393-IAE-2956-Best-In-Show",
-   "date": "2026-11-25T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21392,
-   "title": "IAE 2956 Finale",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21392-IAE-2956-Finale",
-   "date": "2026-11-25T13:54:16+00:00",
-   "approx": true
-  },
-  {
-   "id": 21391,
-   "title": "IAE 2956 Farewell",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21391-IAE-2956-Farewell",
-   "date": "2026-11-25T13:54:16+00:00",
-   "approx": true
-  },
-  {
    "id": 9579806,
    "title": "Spectrum Redesign: Phase 3 Now Live",
    "src": "Spectrum",
    "url": "https://robertsspaceindustries.com/spectrum/community/SC/forum/1/thread/spectrum-redesign-phase-3-now-live",
    "date": "2026-11-25T11:05:03+00:00"
-  },
-  {
-   "id": 21459,
-   "title": "This Week in Star Citizen - November 23, 2026",
-   "url": "https://robertsspaceindustries.com/en/comm-link/transmission/21459-This-Week-In-Star-Citizen",
-   "date": "2026-11-23T12:00:00+00:00",
-   "approx": true
   },
   {
    "id": 9574568,
@@ -628,6 +418,6 @@
    }
   ]
  },
- "updated": "2026-12-25T13:54:17+00:00",
- "checked": "2026-12-26T18:09:20+00:00"
+ "updated": "2026-12-26T21:55:20+00:00",
+ "checked": "2026-12-26T21:55:20+00:00"
 }
