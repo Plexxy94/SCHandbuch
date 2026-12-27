@@ -1264,6 +1264,10 @@
   "copper": {
    "ref": [
     [
+     4300,
+     "Stanton Gateway (Pyro)"
+    ],
+    [
      4200,
      "Terra Gateway (Stanton)"
     ],
@@ -1272,16 +1276,12 @@
      "Rat's Nest"
     ],
     [
-     3900,
-     "Baijini Point"
+     3800,
+     "Pyro Gateway (Stanton)"
     ],
     [
      3800,
      "Rod's Fuel"
-    ],
-    [
-     3700,
-     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1402,10 +1402,6 @@
      "Endgame"
     ],
     [
-     3800,
-     "Gaslight"
-    ],
-    [
      3600,
      "Rod's Fuel"
     ],
@@ -1416,6 +1412,10 @@
     [
      3600,
      "Dudley & Daughters"
+    ],
+    [
+     3500,
+     "PSS Alpha"
     ]
    ],
    "raw": [
@@ -1456,10 +1456,6 @@
      "Dudley & Daughters"
     ],
     [
-     9200,
-     "HUR-L1"
-    ],
-    [
      9100,
      "TDD Orison"
     ],
@@ -1470,6 +1466,10 @@
     [
      8700,
      "Ruin Station"
+    ],
+    [
+     8700,
+     "Patch City"
     ]
    ]
   },
@@ -1528,8 +1528,8 @@
      "Nyx Gateway (Stanton)"
     ],
     [
-     4800,
-     "Stanton Gateway (Pyro)"
+     5000,
+     "Pyro Gateway (Stanton)"
     ],
     [
      4700,
@@ -1541,7 +1541,7 @@
     ],
     [
      4600,
-     "Pyro Gateway (Stanton)"
+     "Stanton Gateway (Pyro)"
     ]
    ]
   },
@@ -1640,10 +1640,6 @@
   "stileron": {
    "ref": [
     [
-     160000,
-     "Levski"
-    ],
-    [
      150000,
      "Deakins Research"
     ],
@@ -1658,6 +1654,10 @@
     [
      140000,
      "TDD New Babbage"
+    ],
+    [
+     140000,
+     "Rayari Kaltag"
     ]
    ]
   },
@@ -1712,8 +1712,8 @@
   "titanium": {
    "ref": [
     [
-     9200,
-     "Starlight Service"
+     8300,
+     "TDD Area 18"
     ],
     [
      8300,
@@ -1765,10 +1765,6 @@
     ],
     [
      11000,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
-     11000,
      "Nyx Gateway (Stanton)"
     ],
     [
@@ -1778,9 +1774,13 @@
     [
      11000,
      "Pyro Gateway (Stanton)"
+    ],
+    [
+     10000,
+     "TDD Area 18"
     ]
    ]
   }
  },
- "updated": "2026-12-27T08:53:51+00:00"
+ "updated": "2026-12-27T16:15:27+00:00"
 }
