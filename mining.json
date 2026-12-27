@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4000,
+     "Dudley & Daughters"
+    ],
+    [
      3800,
      "TDD Area 18"
     ],
@@ -1151,11 +1155,7 @@
     ],
     [
      3800,
-     "Dudley & Daughters"
-    ],
-    [
-     3800,
-     "Everus Harbor"
+     "TDD Orison"
     ]
    ]
   },
@@ -1276,7 +1276,7 @@
      "Rat's Nest"
     ],
     [
-     3800,
+     4100,
      "Pyro Gateway (Stanton)"
     ],
     [
@@ -1378,12 +1378,12 @@
      "CRU-L4"
     ],
     [
-     5400,
-     "TDD New Babbage"
+     4800,
+     "TDD Area 18"
     ],
     [
      4800,
-     "TDD Area 18"
+     "TDD New Babbage"
     ],
     [
      4800,
@@ -1397,10 +1397,6 @@
   },
   "iron": {
    "ref": [
-    [
-     3900,
-     "Endgame"
-    ],
     [
      3600,
      "Rod's Fuel"
@@ -1416,6 +1412,10 @@
     [
      3500,
      "PSS Alpha"
+    ],
+    [
+     3500,
+     "PSS Theta"
     ]
    ],
    "raw": [
@@ -1524,12 +1524,12 @@
   "quartz": {
    "ref": [
     [
-     5300,
-     "Nyx Gateway (Stanton)"
+     5500,
+     "Pyro Gateway (Stanton)"
     ],
     [
-     5000,
-     "Pyro Gateway (Stanton)"
+     5300,
+     "Nyx Gateway (Stanton)"
     ],
     [
      4700,
@@ -1653,11 +1653,11 @@
     ],
     [
      140000,
-     "TDD New Babbage"
+     "Rayari Kaltag"
     ],
     [
      140000,
-     "Rayari Kaltag"
+     "Terra Mills"
     ]
    ]
   },
@@ -1666,10 +1666,6 @@
     [
      29000,
      "TDD Orison"
-    ],
-    [
-     28000,
-     "TDD New Babbage"
     ],
     [
      28000,
@@ -1682,6 +1678,10 @@
     [
      27000,
      "TDD Area 18"
+    ],
+    [
+     27000,
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-27T16:15:27+00:00"
+ "updated": "2026-12-27T20:45:49+00:00"
 }
