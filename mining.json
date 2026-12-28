@@ -1378,12 +1378,12 @@
      "CRU-L4"
     ],
     [
-     4800,
-     "TDD Area 18"
+     5200,
+     "TDD New Babbage"
     ],
     [
      4800,
-     "TDD New Babbage"
+     "TDD Area 18"
     ],
     [
      4800,
@@ -1456,20 +1456,20 @@
      "Dudley & Daughters"
     ],
     [
-     9100,
-     "TDD Orison"
-    ],
-    [
-     8700,
-     "CBD Lorville"
-    ],
-    [
      8700,
      "Ruin Station"
     ],
     [
      8700,
      "Patch City"
+    ],
+    [
+     8700,
+     "Starlight Service"
+    ],
+    [
+     8700,
+     "Endgame"
     ]
    ]
   },
@@ -1653,18 +1653,18 @@
     ],
     [
      140000,
-     "Rayari Kaltag"
+     "TDD New Babbage"
     ],
     [
      140000,
-     "Terra Mills"
+     "Rayari Kaltag"
     ]
    ]
   },
   "taranite": {
    "ref": [
     [
-     29000,
+     28000,
      "TDD Orison"
     ],
     [
@@ -1721,15 +1721,15 @@
     ],
     [
      8300,
-     "CBD Lorville"
-    ],
-    [
-     8300,
      "Ruin Station"
     ],
     [
      8300,
      "Checkmate"
+    ],
+    [
+     8300,
+     "Rod's Fuel"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-28T01:12:35+00:00"
+ "updated": "2026-12-28T08:14:19+00:00"
 }
