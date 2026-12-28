@@ -1114,6 +1114,10 @@
   "agricium": {
    "ref": [
     [
+     12000,
+     "ARC-L4"
+    ],
+    [
      11000,
      "Rod's Fuel"
     ],
@@ -1128,10 +1132,6 @@
     [
      10000,
      "CBD Lorville"
-    ],
-    [
-     10000,
-     "ARC-L4"
     ]
    ]
   },
@@ -1269,19 +1269,19 @@
     ],
     [
      4200,
-     "Terra Gateway (Stanton)"
-    ],
-    [
-     4200,
      "Rat's Nest"
     ],
     [
-     4100,
+     3800,
      "Pyro Gateway (Stanton)"
     ],
     [
      3800,
      "Rod's Fuel"
+    ],
+    [
+     3700,
+     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1326,10 +1326,6 @@
   "diamond": {
    "ref": [
     [
-     9700,
-     "HUR-L1"
-    ],
-    [
      8300,
      "ARC-L5"
     ],
@@ -1344,6 +1340,10 @@
     [
      7700,
      "Pickers Field"
+    ],
+    [
+     7700,
+     "Rappel"
     ]
    ]
   },
@@ -1374,11 +1374,11 @@
   "hephaestanite": {
    "ref": [
     [
-     5600,
-     "CRU-L4"
+     6000,
+     "MIC-L5"
     ],
     [
-     5200,
+     5300,
      "TDD New Babbage"
     ],
     [
@@ -1391,7 +1391,7 @@
     ],
     [
      4800,
-     "TDD Orison"
+     "MIC-L4"
     ]
    ]
   },
@@ -1411,11 +1411,11 @@
     ],
     [
      3500,
-     "PSS Alpha"
+     "Nyx Gateway (Stanton)"
     ],
     [
      3500,
-     "PSS Delta"
+     "Terra Gateway (Stanton)"
     ]
    ],
    "raw": [
@@ -1452,10 +1452,6 @@
   "laranite": {
    "ref": [
     [
-     9700,
-     "Dudley & Daughters"
-    ],
-    [
      8700,
      "Ruin Station"
     ],
@@ -1470,6 +1466,10 @@
     [
      8700,
      "Endgame"
+    ],
+    [
+     8700,
+     "Rat's Nest"
     ]
    ]
   },
@@ -1528,20 +1528,20 @@
      "Pyro Gateway (Stanton)"
     ],
     [
-     5300,
-     "Nyx Gateway (Stanton)"
-    ],
-    [
-     4700,
-     "Seraphim"
-    ],
-    [
      4600,
      "Patch City"
     ],
     [
      4600,
      "Stanton Gateway (Pyro)"
+    ],
+    [
+     4600,
+     "Seraphim"
+    ],
+    [
+     4400,
+     "TDD Area 18"
     ]
    ]
   },
@@ -1616,6 +1616,10 @@
   "silicon": {
    "ref": [
     [
+     3100,
+     "Terra Gateway (Stanton)"
+    ],
+    [
      2900,
      "Patch City"
     ],
@@ -1626,10 +1630,6 @@
     [
      2600,
      "Rat's Nest"
-    ],
-    [
-     2500,
-     "Terra Gateway (Stanton)"
     ],
     [
      2400,
@@ -1664,8 +1664,12 @@
   "taranite": {
    "ref": [
     [
-     28000,
+     29000,
      "TDD Orison"
+    ],
+    [
+     28000,
+     "TDD New Babbage"
     ],
     [
      28000,
@@ -1678,10 +1682,6 @@
     [
      27000,
      "TDD Area 18"
-    ],
-    [
-     27000,
-     "CBD Lorville"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-28T08:14:19+00:00"
+ "updated": "2026-12-28T19:12:15+00:00"
 }
