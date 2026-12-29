@@ -1118,10 +1118,6 @@
      "ARC-L4"
     ],
     [
-     11000,
-     "Rod's Fuel"
-    ],
-    [
      10000,
      "TDD Area 18"
     ],
@@ -1132,6 +1128,10 @@
     [
      10000,
      "CBD Lorville"
+    ],
+    [
+     10000,
+     "HUR-L3"
     ]
    ]
   },
@@ -1186,10 +1186,6 @@
   "beryl": {
    "ref": [
     [
-     24000,
-     "Rod's Fuel"
-    ],
-    [
      22000,
      "HUR-L1"
     ],
@@ -1204,15 +1200,15 @@
     [
      21000,
      "Endgame"
+    ],
+    [
+     20000,
+     "TDD Area 18"
     ]
    ]
   },
   "bexalite": {
    "ref": [
-    [
-     34000,
-     "Rat's Nest"
-    ],
     [
      34000,
      "Sacren's Plot"
@@ -1228,6 +1224,10 @@
     [
      30000,
      "Patch City"
+    ],
+    [
+     30000,
+     "Jackson's Swap"
     ]
    ]
   },
@@ -1264,6 +1264,10 @@
   "copper": {
    "ref": [
     [
+     4700,
+     "Rod's Fuel"
+    ],
+    [
      4300,
      "Stanton Gateway (Pyro)"
     ],
@@ -1274,10 +1278,6 @@
     [
      3800,
      "Pyro Gateway (Stanton)"
-    ],
-    [
-     3800,
-     "Rod's Fuel"
     ],
     [
      3700,
@@ -1330,6 +1330,10 @@
      "ARC-L5"
     ],
     [
+     8200,
+     "Rod's Fuel"
+    ],
+    [
      7700,
      "TDD New Babbage"
     ],
@@ -1340,10 +1344,6 @@
     [
      7700,
      "Pickers Field"
-    ],
-    [
-     7700,
-     "Rappel"
     ]
    ]
   },
@@ -1374,10 +1374,6 @@
   "hephaestanite": {
    "ref": [
     [
-     6000,
-     "MIC-L5"
-    ],
-    [
      5300,
      "TDD New Babbage"
     ],
@@ -1392,6 +1388,10 @@
     [
      4800,
      "MIC-L4"
+    ],
+    [
+     4800,
+     "TDD Orison"
     ]
    ]
   },
@@ -1452,6 +1452,10 @@
   "laranite": {
    "ref": [
     [
+     9700,
+     "Rod's Fuel"
+    ],
+    [
      8700,
      "Ruin Station"
     ],
@@ -1466,10 +1470,6 @@
     [
      8700,
      "Endgame"
-    ],
-    [
-     8700,
-     "Rat's Nest"
     ]
    ]
   },
@@ -1528,16 +1528,16 @@
      "Pyro Gateway (Stanton)"
     ],
     [
+     4700,
+     "Seraphim"
+    ],
+    [
      4600,
      "Patch City"
     ],
     [
      4600,
      "Stanton Gateway (Pyro)"
-    ],
-    [
-     4600,
-     "Seraphim"
     ],
     [
      4400,
@@ -1552,10 +1552,6 @@
      "Ashland"
     ],
     [
-     84000,
-     "ArcCorp 141"
-    ],
-    [
      82000,
      "ArcCorp 157"
     ],
@@ -1566,6 +1562,10 @@
     [
      74000,
      "The Golden Riviera"
+    ],
+    [
+     74000,
+     "Sacren's Plot"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-28T19:12:15+00:00"
+ "updated": "2026-12-29T02:27:23+00:00"
 }
