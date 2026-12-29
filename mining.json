@@ -1276,7 +1276,7 @@
      "Rat's Nest"
     ],
     [
-     3800,
+     3900,
      "Pyro Gateway (Stanton)"
     ],
     [
@@ -1407,15 +1407,15 @@
     ],
     [
      3600,
-     "Dudley & Daughters"
-    ],
-    [
-     3500,
-     "Nyx Gateway (Stanton)"
+     "Gaslight"
     ],
     [
      3500,
      "Terra Gateway (Stanton)"
+    ],
+    [
+     3500,
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1524,8 +1524,8 @@
   "quartz": {
    "ref": [
     [
-     5500,
-     "Pyro Gateway (Stanton)"
+     4800,
+     "Nyx Gateway (Stanton)"
     ],
     [
      4700,
@@ -1540,23 +1540,23 @@
      "Stanton Gateway (Pyro)"
     ],
     [
-     4400,
-     "TDD Area 18"
+     4600,
+     "Pyro Gateway (Stanton)"
     ]
    ]
   },
   "riccite": {
    "ref": [
     [
+     90000,
+     "ArcCorp 157"
+    ],
+    [
      84000,
      "Ashland"
     ],
     [
-     82000,
-     "ArcCorp 157"
-    ],
-    [
-     77000,
+     76000,
      "Levski"
     ],
     [
@@ -1640,6 +1640,10 @@
   "stileron": {
    "ref": [
     [
+     160000,
+     "Levski"
+    ],
+    [
      150000,
      "Deakins Research"
     ],
@@ -1654,10 +1658,6 @@
     [
      140000,
      "TDD New Babbage"
-    ],
-    [
-     140000,
-     "Rayari Kaltag"
     ]
    ]
   },
@@ -1676,12 +1676,12 @@
      "Fallow Field"
     ],
     [
-     28000,
-     "Levski"
+     27000,
+     "TDD Area 18"
     ],
     [
      27000,
-     "TDD Area 18"
+     "CBD Lorville"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-29T02:27:23+00:00"
+ "updated": "2026-12-29T18:52:48+00:00"
 }
