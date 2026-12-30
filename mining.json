@@ -1118,6 +1118,10 @@
      "ARC-L4"
     ],
     [
+     11000,
+     "Rod's Fuel"
+    ],
+    [
      10000,
      "TDD Area 18"
     ],
@@ -1128,10 +1132,6 @@
     [
      10000,
      "CBD Lorville"
-    ],
-    [
-     10000,
-     "HUR-L3"
     ]
    ]
   },
@@ -1214,12 +1214,8 @@
      "Sacren's Plot"
     ],
     [
-     32000,
+     31000,
      "The Golden Riviera"
-    ],
-    [
-     30000,
-     "Rod's Fuel"
     ],
     [
      30000,
@@ -1228,6 +1224,10 @@
     [
      30000,
      "Jackson's Swap"
+    ],
+    [
+     30000,
+     "Canard View"
     ]
    ]
   },
@@ -1264,16 +1264,12 @@
   "copper": {
    "ref": [
     [
-     4700,
-     "Rod's Fuel"
-    ],
-    [
-     4300,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
      4200,
      "Rat's Nest"
+    ],
+    [
+     4100,
+     "Stanton Gateway (Pyro)"
     ],
     [
      3900,
@@ -1282,6 +1278,10 @@
     [
      3700,
      "TDD Area 18"
+    ],
+    [
+     3700,
+     "TDD New Babbage"
     ]
    ],
    "raw": [
@@ -1330,7 +1330,7 @@
      "ARC-L5"
     ],
     [
-     8200,
+     7900,
      "Rod's Fuel"
     ],
     [
@@ -1398,16 +1398,16 @@
   "iron": {
    "ref": [
     [
+     3800,
+     "Gaslight"
+    ],
+    [
      3600,
      "Rod's Fuel"
     ],
     [
-     3600,
+     3500,
      "Megumi"
-    ],
-    [
-     3600,
-     "Gaslight"
     ],
     [
      3500,
@@ -1415,7 +1415,7 @@
     ],
     [
      3500,
-     "PSS Alpha"
+     "PSS Delta"
     ]
    ],
    "raw": [
@@ -1452,10 +1452,6 @@
   "laranite": {
    "ref": [
     [
-     9700,
-     "Rod's Fuel"
-    ],
-    [
      9500,
      "Dudley & Daughters"
     ],
@@ -1470,6 +1466,10 @@
     [
      8700,
      "Starlight Service"
+    ],
+    [
+     8700,
+     "Endgame"
     ]
    ]
   },
@@ -1712,6 +1712,10 @@
   "titanium": {
    "ref": [
     [
+     10000,
+     "Megumi"
+    ],
+    [
      8300,
      "TDD Area 18"
     ],
@@ -1726,10 +1730,6 @@
     [
      8300,
      "Checkmate"
-    ],
-    [
-     8300,
-     "Rod's Fuel"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-30T00:43:32+00:00"
+ "updated": "2026-12-30T07:57:16+00:00"
 }
