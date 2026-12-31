@@ -1227,7 +1227,7 @@
     ],
     [
      30000,
-     "Jackson's Swap"
+     "Canard View"
     ]
    ]
   },
@@ -1264,20 +1264,20 @@
   "copper": {
    "ref": [
     [
-     4200,
-     "Rat's Nest"
-    ],
-    [
-     3900,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
-     3900,
+     4700,
      "Rod's Fuel"
     ],
     [
-     3900,
+     4300,
      "Stanton Gateway (Pyro)"
+    ],
+    [
+     4200,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
+     4200,
+     "Rat's Nest"
     ],
     [
      3800,
@@ -1326,10 +1326,6 @@
   "diamond": {
    "ref": [
     [
-     8200,
-     "Rod's Fuel"
-    ],
-    [
      7700,
      "TDD New Babbage"
     ],
@@ -1344,6 +1340,10 @@
     [
      7700,
      "Rappel"
+    ],
+    [
+     7700,
+     "Dunboro"
     ]
    ]
   },
@@ -1524,7 +1524,7 @@
   "quartz": {
    "ref": [
     [
-     5200,
+     5500,
      "Stanton Gateway (Pyro)"
     ],
     [
@@ -1536,12 +1536,12 @@
      "Patch City"
     ],
     [
-     4600,
-     "Pyro Gateway (Stanton)"
+     4400,
+     "TDD Area 18"
     ],
     [
      4400,
-     "TDD Area 18"
+     "TDD New Babbage"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-30T22:10:21+00:00"
+ "updated": "2026-12-31T18:50:15+00:00"
 }
