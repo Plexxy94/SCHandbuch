@@ -1,6 +1,6 @@
 {
  "status": {
-  "summary": "operational",
+  "summary": "maintenance",
   "systems": [
    {
     "name": "Platform",
@@ -8,7 +8,7 @@
    },
    {
     "name": "Persistent Universe",
-    "status": "operational"
+    "status": "maintenance"
    },
    {
     "name": "Arena Commander",
@@ -690,6 +690,6 @@
    }
   ]
  },
- "updated": "2026-12-31T02:46:15+00:00",
- "checked": "2026-12-31T02:46:15+00:00"
+ "updated": "2026-12-31T11:03:36+00:00",
+ "checked": "2026-12-31T11:03:36+00:00"
 }
