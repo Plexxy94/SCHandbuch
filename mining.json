@@ -1461,15 +1461,15 @@
     ],
     [
      8700,
+     "Patch City"
+    ],
+    [
+     8700,
      "Starlight Service"
     ],
     [
      8700,
      "Endgame"
-    ],
-    [
-     8700,
-     "Gaslight"
     ]
    ]
   },
@@ -1564,7 +1564,7 @@
      "Sacren's Plot"
     ],
     [
-     71000,
+     72000,
      "Levski"
     ]
    ]
@@ -1644,6 +1644,10 @@
      "Deakins Research"
     ],
     [
+     150000,
+     "Levski"
+    ],
+    [
      140000,
      "CBD Lorville"
     ],
@@ -1654,10 +1658,6 @@
     [
      140000,
      "TDD New Babbage"
-    ],
-    [
-     140000,
-     "Rayari Kaltag"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2027-01-01T00:42:48+00:00"
+ "updated": "2027-01-01T08:27:04+00:00"
 }
