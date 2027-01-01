@@ -1114,10 +1114,6 @@
   "agricium": {
    "ref": [
     [
-     12000,
-     "ARC-L4"
-    ],
-    [
      11000,
      "Rod's Fuel"
     ],
@@ -1132,6 +1128,10 @@
     [
      10000,
      "CBD Lorville"
+    ],
+    [
+     10000,
+     "ARC-L3"
     ]
    ]
   },
@@ -1210,10 +1210,6 @@
   "bexalite": {
    "ref": [
     [
-     34000,
-     "Sacren's Plot"
-    ],
-    [
      31000,
      "The Golden Riviera"
     ],
@@ -1228,6 +1224,10 @@
     [
      30000,
      "Canard View"
+    ],
+    [
+     29000,
+     "TDD Area 18"
     ]
    ]
   },
@@ -1268,16 +1268,16 @@
      "Rod's Fuel"
     ],
     [
-     4300,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
      4200,
      "Pyro Gateway (Stanton)"
     ],
     [
      4200,
      "Rat's Nest"
+    ],
+    [
+     4000,
+     "Stanton Gateway (Pyro)"
     ],
     [
      3800,
@@ -1457,7 +1457,7 @@
     ],
     [
      8700,
-     "Patch City"
+     "Ruin Station"
     ],
     [
      8700,
@@ -1524,10 +1524,6 @@
   "quartz": {
    "ref": [
     [
-     5500,
-     "Stanton Gateway (Pyro)"
-    ],
-    [
      4700,
      "Seraphim"
     ],
@@ -1542,6 +1538,10 @@
     [
      4400,
      "TDD New Babbage"
+    ],
+    [
+     4400,
+     "CBD Lorville"
     ]
    ]
   },
@@ -1556,16 +1556,16 @@
      "Ashland"
     ],
     [
-     75000,
-     "Levski"
-    ],
-    [
      74000,
      "The Golden Riviera"
     ],
     [
      74000,
      "Sacren's Plot"
+    ],
+    [
+     71000,
+     "Levski"
     ]
    ]
   },
@@ -1640,10 +1640,6 @@
   "stileron": {
    "ref": [
     [
-     160000,
-     "Levski"
-    ],
-    [
      150000,
      "Deakins Research"
     ],
@@ -1658,6 +1654,10 @@
     [
      140000,
      "TDD New Babbage"
+    ],
+    [
+     140000,
+     "Rayari Kaltag"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2026-12-31T18:50:15+00:00"
+ "updated": "2027-01-01T00:42:48+00:00"
 }
