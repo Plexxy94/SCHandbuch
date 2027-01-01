@@ -1138,6 +1138,10 @@
   "aluminum": {
    "ref": [
     [
+     4600,
+     "Port Tressler"
+    ],
+    [
      3800,
      "TDD Area 18"
     ],
@@ -1152,10 +1156,6 @@
     [
      3800,
      "TDD Orison"
-    ],
-    [
-     3800,
-     "Stanton Gateway (Nyx)"
     ]
    ]
   },
@@ -1269,10 +1269,6 @@
     ],
     [
      4200,
-     "Pyro Gateway (Stanton)"
-    ],
-    [
-     4200,
      "Rat's Nest"
     ],
     [
@@ -1281,7 +1277,11 @@
     ],
     [
      3800,
-     "Terra Gateway (Stanton)"
+     "Baijini Point"
+    ],
+    [
+     3700,
+     "TDD Area 18"
     ]
    ],
    "raw": [
@@ -1378,6 +1378,10 @@
      "TDD New Babbage"
     ],
     [
+     5000,
+     "CRU-L4"
+    ],
+    [
      4800,
      "TDD Area 18"
     ],
@@ -1388,10 +1392,6 @@
     [
      4800,
      "MIC-L4"
-    ],
-    [
-     4800,
-     "TDD Orison"
     ]
    ]
   },
@@ -1415,7 +1415,7 @@
     ],
     [
      3500,
-     "Terra Gateway (Stanton)"
+     "Dudley & Daughters"
     ]
    ],
    "raw": [
@@ -1456,20 +1456,20 @@
      "Dudley & Daughters"
     ],
     [
+     9100,
+     "CBD Lorville"
+    ],
+    [
+     9100,
+     "Stanton Gateway (Nyx)"
+    ],
+    [
      8700,
      "Ruin Station"
     ],
     [
      8700,
      "Patch City"
-    ],
-    [
-     8700,
-     "Starlight Service"
-    ],
-    [
-     8700,
-     "Endgame"
     ]
    ]
   },
@@ -1524,7 +1524,15 @@
   "quartz": {
    "ref": [
     [
-     4700,
+     5500,
+     "Nyx Gateway (Stanton)"
+    ],
+    [
+     5500,
+     "Pyro Gateway (Stanton)"
+    ],
+    [
+     4709,
      "Seraphim"
     ],
     [
@@ -1534,19 +1542,15 @@
     [
      4400,
      "TDD Area 18"
-    ],
-    [
-     4400,
-     "TDD New Babbage"
-    ],
-    [
-     4400,
-     "CBD Lorville"
     ]
    ]
   },
   "riccite": {
    "ref": [
+    [
+     91000,
+     "ArcCorp 141"
+    ],
     [
      90000,
      "ArcCorp 157"
@@ -1562,10 +1566,6 @@
     [
      74000,
      "Sacren's Plot"
-    ],
-    [
-     72000,
-     "Levski"
     ]
    ]
   },
@@ -1649,15 +1649,15 @@
     ],
     [
      140000,
-     "CBD Lorville"
-    ],
-    [
-     140000,
      "TDD Area 18"
     ],
     [
      140000,
      "TDD New Babbage"
+    ],
+    [
+     140000,
+     "Rayari Kaltag"
     ]
    ]
   },
@@ -1721,15 +1721,15 @@
     ],
     [
      8300,
+     "CBD Lorville"
+    ],
+    [
+     8300,
      "Ruin Station"
     ],
     [
      8300,
      "Checkmate"
-    ],
-    [
-     8300,
-     "Rod's Fuel"
     ]
    ]
   },
@@ -1782,5 +1782,5 @@
    ]
   }
  },
- "updated": "2027-01-01T08:27:04+00:00"
+ "updated": "2027-01-01T17:29:10+00:00"
 }
